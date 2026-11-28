@@ -11,7 +11,7 @@ function getInfo() {
     baseUrl: 'https://animealbtv.blogspot.com',
     logo: 'https://animealbtv.blogspot.com/favicon.ico',
     type: 'anime',
-    version: '1.0.1'
+    version: '1.0.2'
   };
 }
 
@@ -150,21 +150,53 @@ function parseFeedItems(text) {
   return items;
 }
 
+// DIAGNOSTIC (v1.0.2): the phone shows an empty list while the feed fetches
+// fine (HTTP 200) and the parse works in QuickJS. Until the cause is known,
+// getHome logs its numbers via console and, when the parse yields nothing,
+// returns one visible DEBUG item carrying those numbers in its title, so the
+// failure mode is readable on screen. Remove once diagnosed.
+function diagLog(msg) {
+  try {
+    if (typeof console !== 'undefined' && console.log) console.log('[albtv] ' + msg);
+  } catch (e) {}
+}
+function debugItem(feedLen, parsed, err) {
+  return {
+    id: 'animealbtv:debug',
+    title: 'DEBUG feed=' + feedLen + ' parsed=' + parsed + (err ? ' err=' + err : ''),
+    url: 'https://animealbtv.blogspot.com',
+    type: 'anime'
+  };
+}
+
 function getHome(opts) {
   return httpGet(FEED).then(function (text) {
+    diagLog('home feed=' + text.length);
     var items = parseFeedItems(text);
+    diagLog('home parsed=' + items.length);
+    if (!items.length) {
+      return [{ id: 'latest', title: 'Latest', items: [debugItem(text.length, 0, '')] }];
+    }
     return [{ id: 'latest', title: 'Latest', items: items }];
-  }).catch(function () { return []; });
+  }).catch(function (e) {
+    var msg = String((e && e.message) || e);
+    diagLog('home ERROR ' + msg);
+    return [{ id: 'latest', title: 'Latest', items: [debugItem(-1, 0, msg)] }];
+  });
 }
 
 function getHomePage(rowId, page, opts) {
   return httpGet(FEED).then(function (text) {
     var items = parseFeedItems(text);
+    diagLog('homePage row=' + rowId + ' page=' + page + ' parsed=' + items.length);
     var p = page && page > 0 ? page : 1;
     var per = 20;
     var start = (p - 1) * per;
     return items.slice(start, start + per);
-  }).catch(function () { return []; });
+  }).catch(function (e) {
+    diagLog('homePage ERROR ' + String((e && e.message) || e));
+    return [];
+  });
 }
 
 function search(query, page, opts) {

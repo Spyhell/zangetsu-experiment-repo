@@ -154,4 +154,4 @@ MIT.
 | The Roku Channel | Movie | 1.0.0 | Free ad-supported movies + series incl. anime (Naruto, Hunter x Hunter), multi-audio HLS up to 1080p, no login. |
 | Popcornflix | Movie | 1.0.0 | Free ad-supported movies + TV series, direct MP4 + subtitles, no login. |
 | Bilibili TV | Anime | 1.0.0 | Licensed donghua + anime (Tales of Herding Gods, 110 free eps), muxed MP4 360p + multi-language subtitles, no login. |
-| Anime Alb TV | Anime | 1.0.3 | Albanian-dubbed anime (Dragon Ball Z, movies) via vidmoly HLS, no login. |
+| Anime Alb TV | Anime | 1.1.0 | Albanian-dubbed anime (Dragon Ball Z, movies) via vidmoly HLS, no login. |

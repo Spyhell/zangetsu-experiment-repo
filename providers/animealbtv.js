@@ -11,11 +11,11 @@ function getInfo() {
     baseUrl: 'https://animealbtv.blogspot.com',
     logo: 'https://animealbtv.blogspot.com/favicon.ico',
     type: 'anime',
-    version: '1.0.0'
+    version: '1.0.1'
   };
 }
 
-var FEED = 'https://animealbtv.blogspot.com/feeds/posts/default?alt=json&max-results=500';
+var FEED = 'https://www.blogger.com/feeds/3613785425331033674/posts/default?alt=json&max-results=500';
 var UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36';
 
 function withTimeout(promise, ms) {
@@ -39,7 +39,7 @@ function httpGet(url) {
   }).then(function (r) {
     if (!r.ok) throw new Error('HTTP ' + r.status + ' ' + url);
     return r.text();
-  }), 15000);
+  }), 25000);
 }
 
 function slugOf(postUrl) {
@@ -170,7 +170,7 @@ function getHomePage(rowId, page, opts) {
 function search(query, page, opts) {
   var q = String(query || '').trim();
   if (!q) return Promise.resolve([]);
-  var url = 'https://animealbtv.blogspot.com/feeds/posts/default?alt=json&max-results=50&q=' + encodeURIComponent(q);
+  var url = 'https://www.blogger.com/feeds/3613785425331033674/posts/default?alt=json&max-results=50&q=' + encodeURIComponent(q);
   return httpGet(url).then(function (text) {
     var items = parseFeedItems(text);
     if (items.length) return items;

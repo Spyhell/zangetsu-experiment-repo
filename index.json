@@ -18,7 +18,7 @@
    "logo": "icons/oppaistream.png",
    "name": "Oppai Stream",
    "type": "anime",
-   "version": "1.0.4"
+   "version": "1.0.5"
   },
   {
    "file": "providers/hanime.js",
@@ -63,7 +63,7 @@
    "logo": "icons/hentaitv.png",
    "name": "HentaiTV",
    "type": "anime",
-   "version": "1.0.0"
+   "version": "1.0.1"
   },
   {
    "file": "providers/internetarchive.js",
@@ -72,7 +72,7 @@
    "logo": "icons/internetarchive.png",
    "name": "Internet Archive",
    "type": "movie",
-   "version": "1.0.3"
+   "version": "1.0.4"
   },
   {
    "file": "providers/filmzie.js",
@@ -162,7 +162,7 @@
    "logo": "icons/supercartoons.png",
    "name": "SuperCartoons",
    "type": "movie",
-   "version": "1.0.0"
+   "version": "1.0.1"
   },
   {
    "file": "providers/kidstv.js",
@@ -180,7 +180,7 @@
    "logo": "icons/animesuge.png",
    "name": "AnimeSuge",
    "type": "anime",
-   "version": "1.0.3"
+   "version": "1.0.4"
   },
   {
    "file": "providers/eztv.js",
@@ -288,7 +288,7 @@
    "logo": "icons/orphanedfilms.png",
    "name": "Orphaned Films",
    "type": "movie",
-   "version": "1.0.2"
+   "version": "1.0.3"
   },
   {
    "file": "providers/toonstream.js",
@@ -324,7 +324,7 @@
    "logo": "icons/classiccartoons.png",
    "name": "Classic Cartoons",
    "type": "anime",
-   "version": "1.0.0"
+   "version": "1.0.1"
   },
   {
    "file": "providers/classictv.js",
@@ -396,7 +396,7 @@
    "logo": "icons/archiveanime.png",
    "name": "Archive Anime",
    "type": "anime",
-   "version": "1.0.0"
+   "version": "1.0.1"
   },
   {
    "file": "providers/vidzee.js",
@@ -495,7 +495,7 @@
    "logo": "icons/nasa.png",
    "name": "NASA Video Library",
    "type": "movie",
-   "version": "1.0.0"
+   "version": "1.0.1"
   },
   {
    "file": "providers/travellivetv.js",
@@ -666,7 +666,7 @@
    "logo": "icons/prelinger.png",
    "name": "Prelinger Archives",
    "type": "movie",
-   "version": "1.0.0"
+   "version": "1.0.1"
   },
   {
    "file": "providers/silentfilms.js",
@@ -675,7 +675,7 @@
    "logo": "icons/silentfilms.png",
    "name": "Silent Films",
    "type": "movie",
-   "version": "1.0.0"
+   "version": "1.0.1"
   },
   {
    "file": "providers/animeworld.js",
@@ -864,7 +864,7 @@
    "logo": "icons/animeparadise.png",
    "name": "AnimeParadise",
    "type": "anime",
-   "version": "1.0.0"
+   "version": "1.0.1"
   },
   {
    "file": "providers/asiancrush.js",
@@ -903,12 +903,138 @@
    "version": "1.0.0"
   },
   {
+   "file": "providers/docurama.js",
+   "id": "docurama",
+   "lang": "en",
+   "logo": "icons/docurama.png",
+   "name": "Docurama",
+   "type": "movie",
+   "version": "1.0.0"
+  },
+  {
    "file": "providers/fandor.js",
    "id": "fandor",
    "lang": "en",
    "logo": "icons/fandor.png",
    "name": "Fandor",
    "type": "movie",
+   "version": "1.0.0"
+  },
+  {
+   "file": "providers/einthusan.js",
+   "id": "einthusan",
+   "lang": "en",
+   "logo": "icons/einthusan.png",
+   "name": "Einthusan",
+   "type": "movie",
+   "version": "1.0.0"
+  },
+  {
+   "file": "providers/cineverse.js",
+   "id": "cineverse",
+   "lang": "en",
+   "logo": "icons/cineverse.png",
+   "name": "Cineverse",
+   "type": "movie",
+   "version": "1.0.0"
+  },
+  {
+   "id": "publicdomainmovie",
+   "name": "Public Domain Movies",
+   "version": "1.0.0",
+   "file": "providers/publicdomainmovie.js",
+   "type": "movie",
+   "lang": "en",
+   "logo": "icons/publicdomainmovie.png"
+  },
+  {
+   "file": "providers/fawesome.js",
+   "id": "fawesome",
+   "lang": "en",
+   "logo": "icons/fawesome.png",
+   "name": "Fawesome",
+   "type": "movie",
+   "version": "1.0.0"
+  },
+  {
+   "file": "providers/animeworldac.js",
+   "id": "animeworldac",
+   "lang": "it",
+   "logo": "icons/animeworldac.png",
+   "name": "AnimeWorld AC",
+   "type": "anime",
+   "version": "1.0.0"
+  },
+  {
+   "file": "providers/fawesomekids.js",
+   "id": "fawesomekids",
+   "lang": "en",
+   "logo": "icons/fawesomekids.png",
+   "name": "Fawesome Kids",
+   "type": "movie",
+   "version": "1.0.0"
+  },
+  {
+   "file": "providers/bobross.js",
+   "id": "bobross",
+   "lang": "en",
+   "logo": "icons/bobross.png",
+   "name": "Bob Ross",
+   "type": "movie",
+   "version": "1.0.0"
+  },
+  {
+   "file": "providers/elrey.js",
+   "id": "elrey",
+   "lang": "en",
+   "logo": "icons/elrey.png",
+   "name": "El Rey",
+   "type": "movie",
+   "version": "1.0.0"
+  },
+  {
+   "file": "providers/qttv.js",
+   "id": "qttv",
+   "lang": "en",
+   "logo": "icons/qttv.png",
+   "name": "QTTV",
+   "type": "movie",
+   "version": "1.0.0"
+  },
+  {
+   "file": "providers/xumo.js",
+   "id": "xumo",
+   "lang": "en",
+   "logo": "icons/xumo.png",
+   "name": "Xumo Play",
+   "type": "movie",
+   "version": "1.0.0"
+  },
+  {
+   "file": "providers/rokuchannel.js",
+   "id": "rokuchannel",
+   "lang": "en",
+   "logo": "icons/rokuchannel.png",
+   "name": "The Roku Channel",
+   "type": "movie",
+   "version": "1.0.0"
+  },
+  {
+   "file": "providers/popcornflix.js",
+   "id": "popcornflix",
+   "lang": "en",
+   "logo": "icons/popcornflix.png",
+   "name": "Popcornflix",
+   "type": "movie",
+   "version": "1.0.0"
+  },
+  {
+   "file": "providers/bilibilitv.js",
+   "id": "bilibilitv",
+   "lang": "en",
+   "logo": "icons/bilibilitv.png",
+   "name": "Bilibili TV",
+   "type": "anime",
    "version": "1.0.0"
   }
  ]

@@ -11,13 +11,15 @@
 //        (folder, res like "4k-2", storageBase) + <track> subtitles
 // New card shape (per-episode):
 //   <a href=".../watch/<Folder>-<ep>/from/<src>" class="episode"
-//      epid="<ep>" data-folder="<Folder>-<ep>">
+//      epid="<ep>" data-layout="1" data-pics="<picsBase>">
 //     <img class="cover" src="<thumb>" alt="<Title> Episode <ep> thumbnail">
 //     <p class="episode-title"><Title></p><p class="episode-number"><ep></p>
+// 2026-11-28: the site dropped data-folder from cards (and home cards now
+// lazy-load covers via data-src); folder is derived from the /watch/<slug>.
 // Video file: <storageBase>/<Folder>/ep.<ext>  (ext from res map: 1=mp4,2=webm)
 // DASH:       <storageBase>/<Folder>/dash/manifest.mpd (app can't play DASH,
 //             so we ship the direct file URL)
-// Shows are grouped by data-folder minus the trailing -<ep>.
+// Shows are grouped by slug minus the trailing -<ep>.
 
 var SOURCE_ID = (typeof __SOURCE_ID !== 'undefined' && __SOURCE_ID)
   ? String(__SOURCE_ID) : 'oppaistream';
@@ -28,7 +30,7 @@ var UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
 
 function getInfo() {
   return { name: 'Oppai Stream', lang: 'en', baseUrl: SITE,
-    logo: SITE + '/assets/logo.png', type: 'anime', version: '1.0.4' };
+    logo: SITE + '/assets/logo.png', type: 'anime', version: '1.0.5' };
 }
 
 function _get(url, ref) {
@@ -56,20 +58,21 @@ function _searchFields(q, page, limit) {
     classes: 'smaller-episode-gap', character_filters: '{}' };
 }
 
-// Split the search/home HTML into episode cards (new 2026-10-31 shape).
+// Split the search/home HTML into episode cards (2026-11-28 shape: the
+// site dropped data-folder from cards; folder now comes from /watch/<slug>).
 function _parseCards(html) {
   var out = [], m;
-  var re = /<a href="(https:\/\/oppai\.stream\/watch\/[^"]+)" class="episode[^"]*" epid="(\d+)" data-folder="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g;
+  var re = /<a href="(https:\/\/oppai\.stream\/watch\/([^"\/]+))[^"]*" class="episode[^"]*" epid="(\d+)"[^>]*>([\s\S]*?)<\/a>/g;
   while ((m = re.exec(html))) {
-    var ep = parseInt(m[2], 10) || 0;
-    var folder = m[3];
+    var ep = parseInt(m[3], 10) || 0;
+    var slug = m[2];
     var inner = m[4];
     var t = inner.match(/episode-title">([^<]+)</);
-    var title = (t ? t[1] : folder).trim();
-    var c = inner.match(/<img class="cover"[^>]*src="([^"]+)"/);
+    var title = (t ? t[1] : slug).trim();
+    var c = inner.match(/<img class="cover"[^>]*(?:data-src|src)="([^"]+)"/);
     var cover = c ? c[1] : null;
-    // show folder: data-folder minus the trailing -<ep>
-    var showFolder = folder;
+    // show folder: slug minus the trailing -<ep>
+    var showFolder = slug;
     var tail = '-' + ep;
     if (ep && showFolder.slice(-tail.length) === tail)
       showFolder = showFolder.slice(0, -tail.length);

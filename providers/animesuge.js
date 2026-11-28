@@ -25,7 +25,7 @@ var PLAYER_RE = /^https?:\/\/(?:[a-z0-9-]+\.)?(?:vidtube\.[a-z]+|megaplay\.[a-z]
 
 function getInfo() {
   return { name: 'AnimeSuge', lang: 'en', baseUrl: SITE,
-    logo: SITE + '/animesuge/images/favicon.png', type: 'anime', version: '1.0.3' };
+    logo: SITE + '/animesuge/images/favicon.png', type: 'anime', version: '1.0.4' };
 }
 
 // ── Pure-JS base64 (encode + decode). Self-contained: the app injects no
@@ -176,13 +176,25 @@ function _fileFromSources(j) {
 }
 
 // ── Network ─────────────────────────────────────────────────────────────────
+function _sleep(ms) {
+  if (typeof setTimeout !== 'function') return Promise.resolve();
+  return new Promise(function (res) { setTimeout(res, ms); });
+}
 // GET a page as text. `xhr` sets the ajax header the /ajax routes expect.
-function _get(url, ref, xhr) {
-  var h = { 'User-Agent': UA, 'Referer': ref || SITE + '/' };
+// 2026-11-18: the episode-list ajax intermittently returns an empty body
+// to Node fetch (same URL passes on retry) — retry empty/failed fetches.
+function _get(url, ref, xhr, attempt) {
+  var h = { 'User-Agent': UA, 'Referer': ref || SITE + '/', 'Connection': 'close' };
   if (xhr) h['X-Requested-With'] = 'XMLHttpRequest';
+  attempt = attempt || 1;
   return fetch(url, { headers: h })
     .then(function (r) { return r.body || ''; })
-    .catch(function () { return ''; });
+    .catch(function () { return ''; })
+    .then(function (body) {
+      if (body) return body;
+      if (attempt >= 3) return '';
+      return _sleep(400 * attempt).then(function () { return _get(url, ref, xhr, attempt + 1); });
+    });
 }
 // The site's /ajax routes wrap their payload in { status, result }. `result`
 // is an HTML string (episode/server lists, home widgets) or an object

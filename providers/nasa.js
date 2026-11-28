@@ -25,7 +25,7 @@ var _NASA_UA = 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, li
 function getInfo() {
   return {
     name: 'NASA Video Library', lang: 'en', baseUrl: 'https://images.nasa.gov',
-    logo: 'https://www.nasa.gov/favicon.ico', type: 'movie', version: '1.0.0'
+    logo: 'https://www.nasa.gov/favicon.ico', type: 'movie', version: '1.0.1'
   };
 }
 
@@ -43,7 +43,7 @@ function _raceTimeout(promise, ms, expired) {
 
 function _getJson(url) {
   return _raceTimeout(fetch(url, {
-    headers: { 'User-Agent': _NASA_UA, 'Accept': 'application/json' }
+    headers: { 'User-Agent': _NASA_UA, 'Accept': 'application/json', 'Connection': 'close' }
   }).then(function (r) {
     if (!r || !r.ok) throw new Error('NASA: HTTP ' + (r && r.status) + ' for ' + url);
     return r.json();

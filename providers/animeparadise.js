@@ -17,15 +17,29 @@ var UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, l
 function getInfo() {
   return { name: 'AnimeParadise', lang: 'en', baseUrl: SITE,
     logo: 'https://animeparadise.moe/icon/favicon-32x32.png',
-    type: 'anime', version: '1.0.0' };
+    type: 'anime', version: '1.0.1' };
 }
 
-function _getJson(url) {
+function _sleep(ms) {
+  if (typeof setTimeout !== 'function') return Promise.resolve();
+  return new Promise(function (res) { setTimeout(res, ms); });
+}
+
+// 2026-11-19: retry on empty body / parse failure — the api.animeparadise.moe
+// endpoint is live (verified via curl) but Node fetch from this VM sometimes
+// returns an empty body (dead-socket class); same fix as the 2026-11-18 trio.
+function _getJson(url, attempt) {
+  attempt = attempt || 1;
   return fetch(url, { headers: { 'User-Agent': UA, 'Referer': SITE + '/' } })
     .then(function (r) { return (r && r.body) || ''; })
     .then(function (b) {
       var j; try { j = JSON.parse(b || 'null'); } catch (e) { j = null; }
-      return j;
+      if (j) return j;
+      if (attempt >= 3) return j;
+      return _sleep(400 * attempt).then(function () { return _getJson(url, attempt + 1); });
+    }).catch(function (e) {
+      if (attempt >= 3) throw e;
+      return _sleep(400 * attempt).then(function () { return _getJson(url, attempt + 1); });
     });
 }
 

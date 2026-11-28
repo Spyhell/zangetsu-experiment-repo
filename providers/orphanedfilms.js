@@ -20,12 +20,12 @@ function getInfo() {
     baseUrl: _HOME,
     logo: _HOME + '/favicon.ico',
     type: 'movie',
-    version: '1.0.2'
+    version: '1.0.3'
   };
 }
 
 function _getJson(url) {
-  return fetch(url, { headers: { 'User-Agent': _UA, 'Accept': 'application/json' } }).then(function (r) {
+  return fetch(url, { headers: { 'User-Agent': _UA, 'Accept': 'application/json', 'Connection': 'close' } }).then(function (r) {
     if (!r.ok) throw new Error('HTTP ' + r.status + ' for ' + url);
     return r.json();
   });
@@ -294,12 +294,13 @@ function _fileRank(f) {
   return mp4 * 10 + base;
 }
 
+/* 2026-11-23: 'Connection: close' — archive.org closes keep-alive sockets after a response; a reused socket dies with UND_ERR_SOCKET on the next request in the same process (verified: metadata 200, download fetch UND_ERR_SOCKET, 206 with Connection: close). */
 /* archive.org/download/<id>/<file> answers 302 -> a dn*.archive.org node.
  * Resolve it here with a 2-byte ranged request and hand the player the
  * direct CDN URL. Falls back to the plain download URL on failure. */
 function _resolveDirect(dlUrl) {
   return fetch(dlUrl, {
-    headers: { 'User-Agent': _UA, 'Range': 'bytes=0-1' }
+    headers: { 'User-Agent': _UA, 'Range': 'bytes=0-1', 'Connection': 'close' }
   }).then(function (r) {
     return (r && r.url) ? r.url : dlUrl;
   }, function () { return dlUrl; });

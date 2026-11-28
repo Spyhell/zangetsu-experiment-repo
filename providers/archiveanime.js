@@ -24,12 +24,13 @@ function getInfo() {
   return {
     name: 'Archive Anime', lang: 'en', baseUrl: 'https://archive.org',
     logo: 'https://archive.org/images/glogo.jpg',
-    type: 'anime', version: '1.0.0'
+    type: 'anime', version: '1.0.1'
   };
 }
 
+/* 2026-11-23: 'Connection: close' — archive.org closes keep-alive sockets after a response; a reused socket dies with UND_ERR_SOCKET on the next request in the same process (verified: metadata 200, download fetch UND_ERR_SOCKET, 206 with Connection: close). */
 function _get(url) {
-  return fetch(url, { headers: { 'User-Agent': UA } }).then(function (r) {
+  return fetch(url, { headers: { 'User-Agent': UA, 'Connection': 'close' } }).then(function (r) {
     if (!r.ok) throw new Error('Archive Anime: HTTP ' + r.status);
     return r.json();
   });

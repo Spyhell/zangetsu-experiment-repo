@@ -10,7 +10,12 @@
 var _SITE = 'https://hentaitv.top';
 var _UA =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36';
-var _HEADERS = { 'User-Agent': _UA, Referer: _SITE + '/', Accept: 'text/html' };
+var _HEADERS = { 'User-Agent': _UA, Referer: _SITE + '/', Accept: 'text/html', 'Connection': 'close' };
+
+function _sleep(ms) {
+  if (typeof setTimeout !== 'function') return Promise.resolve();
+  return new Promise(function (res) { setTimeout(res, ms); });
+}
 
 function getInfo() {
   return {
@@ -19,14 +24,24 @@ function getInfo() {
     baseUrl: _SITE,
     logo: _SITE + '/logo-100.png',
     type: 'anime',
-    version: '1.0.0'
+    version: '1.0.1'
   };
 }
 
-function _getText(url) {
+// 2026-11-18: episode-page fetches intermittently fail from Node (the
+// provider regex itself matches the live page); retry empty/failed fetches.
+function _getText(url, attempt) {
+  attempt = attempt || 1;
   return fetch(url, { headers: _HEADERS }).then(function (r) {
     if (!r.ok && r.status !== 200) throw new Error('http ' + r.status);
     return r.body;
+  }).then(function (body) {
+    if (body) return body;
+    if (attempt >= 3) return body;
+    return _sleep(400 * attempt).then(function () { return _getText(url, attempt + 1); });
+  }).catch(function (e) {
+    if (attempt >= 3) throw e;
+    return _sleep(400 * attempt).then(function () { return _getText(url, attempt + 1); });
   });
 }
 

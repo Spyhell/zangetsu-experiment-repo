@@ -21,13 +21,13 @@ Source repo for the [Zangetsu](https://github.com/Spyou/Zangetsu) app.
 
 | Source | Type | Version | Notes |
 | --- | --- | --- | --- |
-| Oppai Stream | Anime | 1.0.3 | Direct mp4/webm streams up to 4K. |
+| Oppai Stream | Anime | 1.0.5 | Direct mp4/webm streams up to 4K. |
 | Hanime | Anime | 1.0.1 | HLS streams 720p/480p/360p. |
 | HentaiMama | Anime | 1.0.0 | HLS streams up to 1080p. |
 | Anikage | Anime | 1.0.5 | Anime streaming. |
-| HentaiTV | Anime | 1.0.0 | Anime streaming. |
+| HentaiTV | Anime | 1.0.1 | Anime streaming. |
 | ToraStream | Movie | 1.0.3 | Movies & TV shows. |
-| Internet Archive | Movie | 1.0.3 | Public-domain films from archive.org. |
+| Internet Archive | Movie | 1.0.4 | Public-domain films from archive.org. |
 | Filmzie | Movie | 1.0.3 | Free films. |
 | PeerTube Films | Movie | 1.0.3 | Films from PeerTube instances. |
 | Wikimedia Films | Movie | 1.0.3 | Films from Wikimedia Commons. |
@@ -37,10 +37,10 @@ Source repo for the [Zangetsu](https://github.com/Spyou/Zangetsu) app.
 | Live TV India | Movie | 1.0.0 | 700+ live Indian TV channels (News, Sports, Movies, Music, Kids). |
 | World Live TV | Movie | 1.0.0 | Live TV: India + USA + UK (~2,500 channels). |
 | Music Live TV | Movie | 1.0.0 | Live music TV channels worldwide. |
-| SuperCartoons | Movie | 1.0.0 | Classic cartoons, direct mp4. |
+| SuperCartoons | Movie | 1.0.1 | Classic cartoons, direct mp4. |
 | Nyaa Anime | Anime | 1.0.3 | Anime torrents from nyaa.si, ranked by seeders. |
 | Kids Live TV | Movie | 1.0.0 | Live kids TV channels worldwide. |
-| AnimeSuge | Anime | 1.0.3 | Anime streaming with sub & dub, soft subtitles. |
+| AnimeSuge | Anime | 1.0.4 | Anime streaming with sub & dub, soft subtitles. |
 | EZTV | Movie | 1.0.0 | TV series torrents, ranked by seeders. |
 | AnimeTosho | Anime | 1.0.0 | Anime torrent index, magnet streams. |
 | Hindi Dub | Anime | 1.0.0 | Hindi-dubbed anime movies & series. |
@@ -53,11 +53,11 @@ Source repo for the [Zangetsu](https://github.com/Spyou/Zangetsu) app.
 | VidFast | Movie | 1.0.1 | Movies & TV series via multi-server HLS resolver (TMDB-keyed), subtitles. |
 | KissKH | Anime | 1.0.0 | Asian dramas & movies with EN subtitles, direct MP4 streams. |
 | DesiDub Anime | Anime | 1.0.0 | Hindi/Tamil/Telugu dubbed anime, HLS streams via VidMoly. |
-| Orphaned Films | Movie | 1.0.2 | Curated public-domain & forgotten films (Film Noir, Silent, Sci-Fi/Horror, VHS Vault), direct archive.org MP4. |
+| Orphaned Films | Movie | 1.0.3 | Curated public-domain & forgotten films (Film Noir, Silent, Sci-Fi/Horror, VHS Vault), direct archive.org MP4. |
 | ToonStream | Anime | 1.0.1 | Anime, movies & cartoons (incl. Hindi/Tamil/Telugu dubs), HLS via VidMoly. Site moved to tooniboy.xyz. |
 | AniKoto | Anime | 1.0.3 | Anime streaming with sub & dub, HLS + subtitles. |
 | AnimeGG | Anime | 1.0.0 | Anime with sub & dub as separate streams, direct MP4 up to 1080p. |
-| Classic Cartoons | Anime | 1.0.0 | Public-domain classic cartoon shorts (Popeye, Betty Boop), direct MP4 from archive.org. |
+| Classic Cartoons | Anime | 1.0.1 | Public-domain classic cartoon shorts (Popeye, Betty Boop), direct MP4 from archive.org. |
 | Classic TV Vault | Movie | 1.0.0 | Public-domain vintage TV serials (Dragnet, Lone Ranger, Sherlock Holmes), direct MP4 from archive.org. |
 | Sports Live TV | Movie | 1.0.0 | ~450 live sports channels worldwide (football, ESPN/beIN, outdoor sports), direct HLS. |
 | Movies Live TV | Movie | 1.0.0 | ~790 live 24/7 movie channels (action, comedy, classic, family, series), direct HLS. |
@@ -86,7 +86,7 @@ MIT.
 | News Live TV | Movie | 1.0.0 | ~1,000 live news channels worldwide (BBC, CNN, Sky, Al Jazeera, NDTV), direct HLS. |
 | Documentary Live TV | Movie | 1.0.0 | ~250 live documentary channels (nature, science, docuseries, culture), direct HLS. |
 | YTS | Movie | 1.0.0 | Curated movie torrents (magnet links, quality/size/seeds), played by the app's torrent engine. |
-| Archive Anime | Anime | 1.0.0 | ~37k anime from the Internet Archive collection, direct mp4, per-episode files. |
+| Archive Anime | Anime | 1.0.1 | ~37k anime from the Internet Archive collection, direct mp4, per-episode files. |
 | VidZee | Movie | 1.0.0 | Movies & TV shows via VidZee's direct stream API (multi-server, no login), direct HLS. |
 | Entertainment Live TV | Movie | 1.0.0 | ~900 live entertainment channels worldwide (Zee, Colors, Sony, reality, variety), direct HLS. |
 | SubsPlease | Anime | 1.0.0 | Current-season English-subbed anime, torrent magnets in 480p/720p/1080p, played by the app's torrent engine. |
@@ -95,7 +95,7 @@ MIT.
 | Animation Live TV | Movie | 1.0.0 | ~160 live cartoon & anime channels (Animax, Anime Vision, Cartoon Network), direct HLS. |
 | Odysee | Movie | 1.0.0 | Movies, series & anime from Odysee's public API — trending/new releases, direct mp4, no login. |
 | Comedy Live TV | Movie | 1.0.0 | ~215 live 24/7 comedy channels worldwide (stand-up, sitcoms), direct HLS. |
-| NASA Video Library | Movie | 1.0.0 | NASA's public video library — Mars, Apollo, ISS, Artemis footage, direct mp4 (360p–Original) + English captions, no login. |
+| NASA Video Library | Movie | 1.0.1 | NASA's public video library — Mars, Apollo, ISS, Artemis footage, direct mp4 (360p–Original) + English captions, no login. |
 | Travel Live TV | Movie | 1.0.0 | ~60 live 24/7 travel channels worldwide (destinations, beaches, adventure), direct HLS. |
 | 9Anime | Anime | 1.0.0 | English sub + dub anime, HLS (Auto/1080p/720p/480p) with multi-language subtitles. |
 | VidSpark | Movie | 1.0.0 | Movies & TV shows via TMDB catalog, direct HLS (Auto/1080p/720p), no login. |
@@ -108,8 +108,8 @@ MIT.
 | MMani | Anime | 1.0.0 | Anime BD/WEB releases, English subbed HLS (720p/1080p) with English subtitles, no login. |
 | NekoSama | Anime | 1.0.1 | French VF/VOSTFR anime, signed HLS (Auto + quality variants) via ansembed embeds, no login. |
 | AV1Please | Anime | 1.0.3 | Tiny AV1 encodes (sub + dual audio), direct file + DASH streams via the site API, no login. |
-| Prelinger Archives | Movie | 1.0.0 | Ephemeral films & educational shorts from archive.org's Prelinger collection, direct MP4, no login. |
-| Silent Films | Movie | 1.0.0 | Silent-era features & shorts from archive.org's silent_films collection, direct MP4, no login. |
+| Prelinger Archives | Movie | 1.0.1 | Ephemeral films & educational shorts from archive.org's Prelinger collection, direct MP4, no login. |
+| Silent Films | Movie | 1.0.1 | Silent-era features & shorts from archive.org's silent_films collection, direct MP4, no login. |
 | AnimeWorld | Anime | 1.0.0 | Italian anime (Italian subs + some Italian dubs), direct MP4 via the site API, no login. |
 | MyAsianTV | Movie | 1.0.0 | Asian dramas & movies (K/C/J), English subs via MegaPlay + VidBasic servers, no login. |
 | Library of Congress | Movie | 1.0.0 | Public-domain film classics from the LOC National Screening Room, direct MP4/HLS 1080p, no login. |
@@ -128,15 +128,29 @@ MIT.
 | Otakudesu | Anime | 1.0.0 | Indonesian-subbed anime, direct MP4 (360p) via Blogger/googlevideo, no login. Stream URLs are IP-bound — phone is the verdict on playback. |
 | HidoriStream | Anime | 1.0.0 | Indonesian-subbed anime, direct MP4 on episode pages, no login. |
 | TioAnime | Anime | 1.0.0 | Spanish-subbed anime, direct MP4 via YourUpload embeds (Referer forwarded), no login. |
-| AnimeParadise | Anime | 1.0.0 | English-subbed anime, HLS (1080p/720p/480p) via the site's own stream proxy + English subtitles, no login. |
+| AnimeParadise | Anime | 1.0.1 | English-subbed anime, HLS (1080p/720p/480p) via the site's own stream proxy + English subtitles, no login. |
 | AniZone | Anime | 1.0.0 | English-subbed anime, multi-audio HLS (Japanese + English tracks, 1080p/720p/360p) + English subtitles, no login. |
 | AsianCrush | Movie | 1.0.1 | Free Asian dramas + movies, HLS up to 1080p (subs burned in), no login. |
 | Midnight Pulp | Movie | 1.0.0 | Free cult/horror/exploitation films, HLS up to 1080p (subs burned in), no login. |
 | Screambox | Movie | 1.0.0 | Free horror films + documentaries, HLS up to 1080p (subs burned in), no login. |
 | Dove Channel | Movie | 1.0.0 | Free family/faith films + series, HLS up to 1080p (subs burned in), no login. |
 | Fandor | Movie | 1.0.0 | Free arthouse/indie/festival films, HLS up to 1080p (subs burned in), no login. |
+| Einthusan | Movie | 1.0.0 | Free South Asian cinema (Tamil/Hindi/Telugu/Malayalam/Kannada), direct MP4 HD, no login. |
+| Cineverse | Movie | 1.0.0 | Free movies + series, HLS up to 1080p (subs burned in), no login. |
 | AniLibria | Anime | 1.0.0 | Russian-voiced anime, direct streams, no login. |
 | TED Talks | Movie | 1.0.1 | TED Talks on creativity, science, tech and more, direct video, no login. |
 | Samehadaku | Anime | 1.0.0 | Indonesian-subbed anime, direct streams, no login. |
 | Red Bull TV | Movie | 1.0.0 | Sports, adventure and action films and documentaries, direct HLS, no login. |
 | Animetsu | Anime | 1.0.0 | English-subbed anime, HLS via MegaPlay embeds, no login. |
+| Fawesome | Movie | 1.0.0 | Free ad-supported movies + TV series (FilmRise catalog), clear HLS + English subtitles, no login. |
+| Public Domain Movies | Movie | 1.0.0 | Classic public-domain films, direct MP4 via archive.org, no login. |
+| AnimeWorld AC | Anime | 1.0.0 | Italian-subbed/dubbed anime, direct MP4 via episode API, no login. |
+| Fawesome Kids | Movie | 1.0.0 | Free kids shows + videos (CoComelon, Nastya), clear HLS, no login. |
+| Docurama | Movie | 1.0.0 | Free documentaries (98 titles), HLS up to 1080p, no login. |
+| Bob Ross | Movie | 1.0.0 | The Joy of Painting episodes (100 titles), free HLS, no login. |
+| El Rey | Movie | 1.0.0 | Action/martial-arts/cult films (100 titles), free HLS up to 1080p, no login. |
+| QTTV | Movie | 1.0.0 | LGBTQ+ films (83 titles), free HLS up to 1080p, no login. |
+| Xumo Play | Movie | 1.0.0 | Free ad-supported live TV — 455 channels (Movies, News, Sports, Comedy, Kids), clear HLS, no login. |
+| The Roku Channel | Movie | 1.0.0 | Free ad-supported movies + series incl. anime (Naruto, Hunter x Hunter), multi-audio HLS up to 1080p, no login. |
+| Popcornflix | Movie | 1.0.0 | Free ad-supported movies + TV series, direct MP4 + subtitles, no login. |
+| Bilibili TV | Anime | 1.0.0 | Licensed donghua + anime (Tales of Herding Gods, 110 free eps), muxed MP4 360p + multi-language subtitles, no login. |

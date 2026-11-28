@@ -23,14 +23,27 @@ function getInfo() {
   return {
     name: 'SuperCartoons', lang: 'en', baseUrl: SITE,
     logo: SITE + '/wp-content/themes/supercartoons/images/logo.png',
-    type: 'movie', version: '1.0.0'
+    type: 'movie', version: '1.0.1'
   };
 }
 
-function _get(url) {
-  return fetch(url, { headers: { 'User-Agent': UA, 'Referer': SITE + '/' } })
+function _sleep(ms) {
+  if (typeof setTimeout !== 'function') return Promise.resolve();
+  return new Promise(function (res) { setTimeout(res, ms); });
+}
+
+// 2026-11-18: the site intermittently returns an empty body to Node fetch
+// (same URL passes on retry) — retry empty/failed fetches up to 3 times.
+function _get(url, attempt) {
+  attempt = attempt || 1;
+  return fetch(url, { headers: { 'User-Agent': UA, 'Referer': SITE + '/', 'Connection': 'close' } })
     .then(function (r) { return r.body || ''; })
-    .catch(function () { return ''; });
+    .catch(function () { return ''; })
+    .then(function (body) {
+      if (body) return body;
+      if (attempt >= 3) return '';
+      return _sleep(400 * attempt).then(function () { return _get(url, attempt + 1); });
+    });
 }
 
 function _htmlUnesc(s) {

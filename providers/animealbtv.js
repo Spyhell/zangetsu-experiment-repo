@@ -11,7 +11,7 @@ function getInfo() {
     baseUrl: 'https://animealbtv.blogspot.com',
     logo: 'https://animealbtv.blogspot.com/favicon.ico',
     type: 'anime',
-    version: '1.0.3'
+    version: '1.1.0'
   };
 }
 
@@ -92,7 +92,8 @@ function entryToItem(entry, contentHtml) {
     id: 'animealbtv:' + slugOf(postUrl),
     title: title,
     url: postUrl,
-    type: eps.length > 1 ? 'anime' : 'movie'
+    type: eps.length > 1 ? 'anime' : 'movie',
+    _eps: eps.length
   };
   var cover = firstCover(contentHtml);
   if (cover) item.cover = cover;
@@ -101,7 +102,9 @@ function entryToItem(entry, contentHtml) {
 }
 
 // Parse episode entries out of a post's HTML. Returns Episode[] with
-// string ids; only vidmoly.biz embeds are kept.
+// string ids; only vidmoly embeds are kept (biz/net/org — .net 301s to .biz,
+// .org serves the same player directly; .me is broken, vidoza/videzz/do7go/
+// dsvplay are all 404, voe/chuckle-tube are JS-gated, so none of those ship).
 function parseEpisodes(html, postUrl) {
   var slug = slugOf(postUrl);
   var out = [];
@@ -114,7 +117,8 @@ function parseEpisodes(html, postUrl) {
     var epId = m[1];
     var titulli = m[2] || epId;
     var videoUrl = m[3];
-    if (videoUrl.indexOf('vidmoly.biz/embed-') === -1) continue;
+    if (videoUrl.indexOf('//') === 0) videoUrl = 'https:' + videoUrl;
+    if (!/vidmoly\.(biz|net|org)\/embed-/.test(videoUrl)) continue;
     var num = null;
     var nm = titulli.match(/(\d+)\s*$/);
     if (nm) num = parseInt(nm[1], 10);
@@ -133,13 +137,14 @@ function parseEpisodes(html, postUrl) {
     out.push(ep);
   }
   if (out.length) return out;
-  // Movie posts: a single vidmoly.biz iframe embed, no episode list.
-  var ifr = html.match(/<iframe[^>]+src\s*=\s*["'](https:\/\/vidmoly\.biz\/embed-[A-Za-z0-9]+\.html)["']/i);
+  // Movie posts: a single vidmoly iframe embed, no episode list. The iframe
+  // src is often protocol-relative (//vidmoly.net/...).
+  var ifr = html.match(/<iframe[^>]+src\s*=\s*["'](?:https?:)?\/\/(vidmoly\.(?:biz|net|org)\/embed-[A-Za-z0-9]+\.html)["']/i);
   if (ifr) {
     out.push({
       id: 'animealbtv:' + slug + ':movie',
       title: 'Filmi',
-      url: ifr[1],
+      url: 'https://' + ifr[1],
       number: 1
     });
   }
@@ -160,56 +165,46 @@ function parseFeedItems(text) {
   return items;
 }
 
-// DIAGNOSTIC (v1.0.2): the phone shows an empty list while the feed fetches
-// fine (HTTP 200) and the parse works in QuickJS. Until the cause is known,
-// getHome logs its numbers via console and, when the parse yields nothing,
-// returns one visible DEBUG item carrying those numbers in its title, so the
-// failure mode is readable on screen. Remove once diagnosed.
-function diagLog(msg) {
-  try {
-    if (typeof console !== 'undefined' && console.log) console.log('[albtv] ' + msg);
-  } catch (e) {}
-}
-function debugItem(feedLen, parsed, err) {
-  // Error first: the card shows ~2 lines, and the error is the part that
-  // identifies the cause (v1.0.2's 'DEBUG feed=... err=cl...' truncated it).
-  var msg = String(err || '');
-  return {
-    id: 'animealbtv:debug',
-    title: 'ERR ' + (msg ? msg.slice(0, 90) : 'no-error') + ' | feed=' + feedLen + ' parsed=' + parsed,
-    url: 'https://animealbtv.blogspot.com',
-    type: 'anime'
-  };
+function stripEps(items) {
+  for (var i = 0; i < items.length; i++) delete items[i]._eps;
+  return items;
 }
 
-function getHome(opts) {
+// Load the catalog once and split it into home rows. entryToItem stashes the
+// episode count on _eps so rows can split series vs movies; it is stripped
+// before anything is returned.
+function loadRows() {
   return httpGet(FEED).then(function (text) {
-    diagLog('home feed=' + text.length);
     var items = parseFeedItems(text);
-    diagLog('home parsed=' + items.length);
-    if (!items.length) {
-      return [{ id: 'latest', title: 'Latest', items: [debugItem(text.length, 0, '')] }];
+    var series = [];
+    var movies = [];
+    for (var i = 0; i < items.length; i++) {
+      if (items[i]._eps > 1) series.push(items[i]);
+      else movies.push(items[i]);
     }
-    return [{ id: 'latest', title: 'Latest', items: items }];
-  }).catch(function (e) {
-    var msg = String((e && e.message) || e);
-    diagLog('home ERROR ' + msg);
-    return [{ id: 'latest', title: 'Latest', items: [debugItem(-1, 0, msg)] }];
+    stripEps(items);
+    var rows = [{ id: 'latest', title: 'Latest', items: items }];
+    if (series.length) rows.push({ id: 'seriale', title: 'Seriale', items: series });
+    if (movies.length) rows.push({ id: 'filma', title: 'Filma', items: movies });
+    return rows;
   });
 }
 
+function getHome(opts) {
+  return loadRows().catch(function () { return []; });
+}
+
 function getHomePage(rowId, page, opts) {
-  return httpGet(FEED).then(function (text) {
-    var items = parseFeedItems(text);
-    diagLog('homePage row=' + rowId + ' page=' + page + ' parsed=' + items.length);
+  return loadRows().then(function (rows) {
+    var items = [];
+    for (var i = 0; i < rows.length; i++) {
+      if (rows[i].id === rowId) { items = rows[i].items; break; }
+    }
     var p = page && page > 0 ? page : 1;
     var per = 20;
     var start = (p - 1) * per;
     return items.slice(start, start + per);
-  }).catch(function (e) {
-    diagLog('homePage ERROR ' + String((e && e.message) || e));
-    return [];
-  });
+  }).catch(function () { return []; });
 }
 
 function search(query, page, opts) {
@@ -263,7 +258,8 @@ function getEpisodes(url, opts) {
 
 function getVideoSources(episodeUrl) {
   var embedUrl = String(episodeUrl || '');
-  if (embedUrl.indexOf('vidmoly.biz/embed-') === -1) return Promise.resolve([]);
+  if (embedUrl.indexOf('//') === 0) embedUrl = 'https:' + embedUrl;
+  if (!/vidmoly\.(biz|net|org)\/embed-/.test(embedUrl)) return Promise.resolve([]);
   return httpGet(embedUrl).then(function (html) {
     var m = html.match(/file\s*:\s*'([^']+\.m3u8[^']*)'/i) ||
             html.match(/file\s*:\s*"([^"]+\.m3u8[^"]*)"/i);

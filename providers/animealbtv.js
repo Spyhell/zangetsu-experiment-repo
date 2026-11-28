@@ -11,7 +11,7 @@ function getInfo() {
     baseUrl: 'https://animealbtv.blogspot.com',
     logo: 'https://animealbtv.blogspot.com/favicon.ico',
     type: 'anime',
-    version: '1.0.2'
+    version: '1.0.3'
   };
 }
 
@@ -19,6 +19,16 @@ var FEED = 'https://www.blogger.com/feeds/3613785425331033674/posts/default?alt=
 var UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36';
 
 function withTimeout(promise, ms) {
+  // v1.0.2 on the user's phone failed in getHome with an error starting
+  // 'cl...' — consistent with setTimeout/clearTimeout being undefined in
+  // that app build's JS runtime (the race's reject handler calls
+  // clearTimeout, so a missing timer surfaces as a 'clearTimeout...' error
+  // and discards the fetch result). Race only when BOTH timers exist;
+  // otherwise return the bare promise and rely on the app's own per-call
+  // timeout (30s getHome / 20s getHomePage).
+  if (typeof setTimeout !== 'function' || typeof clearTimeout !== 'function') {
+    return promise;
+  }
   var t;
   var timer = new Promise(function (resolve, reject) {
     t = setTimeout(function () { reject(new Error('timeout')); }, ms);
@@ -161,9 +171,12 @@ function diagLog(msg) {
   } catch (e) {}
 }
 function debugItem(feedLen, parsed, err) {
+  // Error first: the card shows ~2 lines, and the error is the part that
+  // identifies the cause (v1.0.2's 'DEBUG feed=... err=cl...' truncated it).
+  var msg = String(err || '');
   return {
     id: 'animealbtv:debug',
-    title: 'DEBUG feed=' + feedLen + ' parsed=' + parsed + (err ? ' err=' + err : ''),
+    title: 'ERR ' + (msg ? msg.slice(0, 90) : 'no-error') + ' | feed=' + feedLen + ' parsed=' + parsed,
     url: 'https://animealbtv.blogspot.com',
     type: 'anime'
   };

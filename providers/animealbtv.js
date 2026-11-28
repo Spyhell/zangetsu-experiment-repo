@@ -11,7 +11,7 @@ function getInfo() {
     baseUrl: 'https://animealbtv.blogspot.com',
     logo: 'https://animealbtv.blogspot.com/favicon.ico',
     type: 'anime',
-    version: '1.1.0'
+    version: '1.1.1'
   };
 }
 
@@ -170,9 +170,12 @@ function stripEps(items) {
   return items;
 }
 
-// Load the catalog once and split it into home rows. entryToItem stashes the
-// episode count on _eps so rows can split series vs movies; it is stripped
-// before anything is returned.
+// Rows carry NO id on purpose (v1.1.1): with an id the app uses server-side
+// getHomePage for See All, which does not paginate on the user's phone build
+// (See All stops after page 1). Without an id the app falls back to the
+// client-side lazy list — the proven pattern in this repo (SuperCartoons:
+// rows are {title, items} only, See All pages the full list in batches).
+// getHomePage stays implemented below but is unused while rows have no ids.
 function loadRows() {
   return httpGet(FEED).then(function (text) {
     var items = parseFeedItems(text);
@@ -183,9 +186,9 @@ function loadRows() {
       else movies.push(items[i]);
     }
     stripEps(items);
-    var rows = [{ id: 'latest', title: 'Latest', items: items }];
-    if (series.length) rows.push({ id: 'seriale', title: 'Seriale', items: series });
-    if (movies.length) rows.push({ id: 'filma', title: 'Filma', items: movies });
+    var rows = [{ title: 'Latest', items: items }];
+    if (series.length) rows.push({ title: 'Seriale', items: series });
+    if (movies.length) rows.push({ title: 'Filma', items: movies });
     return rows;
   });
 }

@@ -14,7 +14,7 @@
 function getInfo() {
   return { name: 'MyAsianTV', lang: 'en', baseUrl: _base(),
            logo: _base() + '/wp-content/uploads/2026/08/cropped-cropped-cropped-favicon-2-32x32-1-32x32-1-270x270.webp',
-           type: 'movie', version: '1.0.0' };
+           type: 'movie', version: '1.0.1' };
 }
 
 var MATV_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36';
@@ -58,7 +58,10 @@ function _fetchPath(path, label, headers) {
   bases.forEach(function (base) {
     chain = chain.then(null, function () {
       var p = fetch(base + path, {
-        headers: _mergeHeaders({ 'User-Agent': MATV_UA, 'Referer': base + '/', 'Accept': 'text/html' }, headers)
+        // 2026-11-29: 'Connection: close' — repeat fetches to myasiantv.vc
+        // died with UND_ERR_SOCKET (undici keep-alive bug); same fix class
+        // as the 2026-11-23 batch and TED v1.0.2.
+        headers: _mergeHeaders({ 'User-Agent': MATV_UA, 'Referer': base + '/', 'Accept': 'text/html', 'Connection': 'close' }, headers)
       }).then(function (r) {
         if (!r || !r.ok) throw new Error('HTTP ' + (r ? r.status : 'none') + ' ' + label);
         return r.text();
@@ -345,7 +348,7 @@ function _tryServer(embed, epUrl) {
   var isMega = host.indexOf('megaplay') >= 0;
   var p = fetch(embed, {
     headers: { 'User-Agent': MATV_UA, 'Referer': epUrl,
-               'Origin': _base(), 'Accept': 'text/html' }
+               'Origin': _base(), 'Accept': 'text/html', 'Connection': 'close' }
   }).then(function (r) {
     if (!r || !r.ok) throw new Error('HTTP ' + (r ? r.status : 'none') + ' embed');
     return r.text();
@@ -375,7 +378,7 @@ function _vidbasicSource(html, embed, epUrl) {
   var base = embed.replace(/^https?:\/\/([^\/]+).*/i, '$1');
   var player = /^https?:\/\//i.test(m[1]) ? m[1] : 'https://' + base + m[1];
   var p = fetch(player, {
-    headers: { 'User-Agent': MATV_UA, 'Referer': embed, 'Accept': 'text/html' }
+    headers: { 'User-Agent': MATV_UA, 'Referer': embed, 'Accept': 'text/html', 'Connection': 'close' }
   }).then(function (r) {
     if (!r || !r.ok) throw new Error('HTTP ' + (r ? r.status : 'none') + ' 3rdplayer');
     return r.text();

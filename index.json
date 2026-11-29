@@ -486,7 +486,7 @@
       "logo": "icons/ted.png",
       "name": "TED Talks",
       "type": "movie",
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "file": "providers/nasa.js",
@@ -689,7 +689,7 @@
     {
       "id": "myasiantv",
       "name": "MyAsianTV",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file": "providers/myasiantv.js",
       "icon": "icons/myasiantv.png",
       "type": "movie",
@@ -1045,6 +1045,15 @@
       "name": "Anime Alb TV",
       "type": "anime",
       "version": "1.1.1"
+    },
+    {
+      "file": "providers/rarefilmm.js",
+      "id": "rarefilmm",
+      "lang": "en",
+      "logo": "icons/rarefilmm.png",
+      "name": "Rarefilmm",
+      "type": "movie",
+      "version": "1.0.0"
     }
   ]
 }

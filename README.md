@@ -111,7 +111,8 @@ MIT.
 | Prelinger Archives | Movie | 1.0.1 | Ephemeral films & educational shorts from archive.org's Prelinger collection, direct MP4, no login. |
 | Silent Films | Movie | 1.0.1 | Silent-era features & shorts from archive.org's silent_films collection, direct MP4, no login. |
 | AnimeWorld | Anime | 1.0.0 | Italian anime (Italian subs + some Italian dubs), direct MP4 via the site API, no login. |
-| MyAsianTV | Movie | 1.0.0 | Asian dramas & movies (K/C/J), English subs via MegaPlay + VidBasic servers, no login. |
+| MyAsianTV | Movie | 1.0.1 | Asian dramas & movies (K/C/J), English subs via MegaPlay + VidBasic servers, no login. |
+| Rarefilmm | Movie | 1.0.0 | Rare & obscure films, signed HLS + direct MP4 via OK.RU embeds, no login. |
 | Library of Congress | Movie | 1.0.0 | Public-domain film classics from the LOC National Screening Room, direct MP4/HLS 1080p, no login. |
 | UHDMovies | Movie | 1.0.1 | Movies & TV shows, 4K/HDR with Hindi-English dual audio, direct file via signed links, no login. |
 | MultiMovies | Movie | 1.0.1 | Movies & TV shows via VidBolt HLS, multi-audio tracks (Hindi/Tamil/Telugu/English) + English subs, no login. |
@@ -138,7 +139,7 @@ MIT.
 | Einthusan | Movie | 1.0.0 | Free South Asian cinema (Tamil/Hindi/Telugu/Malayalam/Kannada), direct MP4 HD, no login. |
 | Cineverse | Movie | 1.0.0 | Free movies + series, HLS up to 1080p (subs burned in), no login. |
 | AniLibria | Anime | 1.0.0 | Russian-voiced anime, direct streams, no login. |
-| TED Talks | Movie | 1.0.1 | TED Talks on creativity, science, tech and more, direct video, no login. |
+| TED Talks | Movie | 1.0.2 | TED Talks on creativity, science, tech and more, direct video, no login. |
 | Samehadaku | Anime | 1.0.0 | Indonesian-subbed anime, direct streams, no login. |
 | Red Bull TV | Movie | 1.0.0 | Sports, adventure and action films and documentaries, direct HLS, no login. |
 | Animetsu | Anime | 1.0.0 | English-subbed anime, HLS via MegaPlay embeds, no login. |
@@ -154,4 +155,4 @@ MIT.
 | The Roku Channel | Movie | 1.0.0 | Free ad-supported movies + series incl. anime (Naruto, Hunter x Hunter), multi-audio HLS up to 1080p, no login. |
 | Popcornflix | Movie | 1.0.0 | Free ad-supported movies + TV series, direct MP4 + subtitles, no login. |
 | Bilibili TV | Anime | 1.0.0 | Licensed donghua + anime (Tales of Herding Gods, 110 free eps), muxed MP4 360p + multi-language subtitles, no login. |
-| Anime Alb TV | Anime | 1.1.1 | Albanian-dubbed anime (Dragon Ball Z, movies) via vidmoly HLS, no login. |
+| Anime Alb TV | Anime | 1.0.0 | Albanian-dubbed anime (Dragon Ball Z, movies) via vidmoly HLS, no login. |

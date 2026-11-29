@@ -22,7 +22,7 @@ var _TED_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHT
 function getInfo() {
   return {
     name: 'TED Talks', lang: 'en', baseUrl: _TED_SITE,
-    logo: _TED_SITE + '/favicon.ico', type: 'movie', version: '1.0.1'
+    logo: _TED_SITE + '/favicon.ico', type: 'movie', version: '1.0.2'
   };
 }
 
@@ -39,8 +39,12 @@ function _raceTimeout(promise, ms, expired) {
 }
 
 function _fetchText(url) {
+  // 2026-11-29: 'Connection: close' — ted.com fetches hit the undici
+  // keep-alive socket bug (UND_ERR_SOCKET) on repeat calls to the same
+  // host; getDetail passed but the next getVideoSources fetch died.
+  // Same fix class as the 2026-11-23 batch (hentaitv, supercartoons...).
   return _raceTimeout(fetch(url, {
-    headers: { 'User-Agent': _TED_UA, 'Accept-Language': 'en-US,en;q=0.9' }
+    headers: { 'User-Agent': _TED_UA, 'Accept-Language': 'en-US,en;q=0.9', 'Connection': 'close' }
   }).then(function (r) {
     if (!r || !r.ok) throw new Error('TED: HTTP ' + (r && r.status) + ' for ' + url);
     return r.text();

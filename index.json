@@ -1054,6 +1054,24 @@
       "name": "Rarefilmm",
       "type": "movie",
       "version": "1.0.0"
+    },
+    {
+      "file": "providers/plex.js",
+      "id": "plex",
+      "lang": "en",
+      "logo": "icons/plex.png",
+      "name": "Plex",
+      "type": "movie",
+      "version": "1.0.0"
+    },
+    {
+      "file": "providers/ondemandkorea.js",
+      "id": "ondemandkorea",
+      "lang": "en",
+      "logo": "icons/ondemandkorea.png",
+      "name": "OnDemandKorea",
+      "type": "movie",
+      "version": "1.0.0"
     }
   ]
 }

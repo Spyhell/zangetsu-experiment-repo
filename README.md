@@ -115,6 +115,7 @@ MIT.
 | Rarefilmm | Movie | 1.0.0 | Rare & obscure films, signed HLS + direct MP4 via OK.RU embeds, no login. |
 | Plex | Movie | 1.0.0 | Free movies (movies-only v1.0.0), non-DRM HLS via the Plex VOD API, no login. |
 | OnDemandKorea | Movie | 1.0.0 | Free K-dramas, variety & movies with English subs, HLS via the ODK API, no login. |
+| AnimeSalt | Anime | 1.0.0 | Hindi/English/Japanese dubbed + subbed anime, multi-audio HLS via ravok, no login. |
 | Library of Congress | Movie | 1.0.0 | Public-domain film classics from the LOC National Screening Room, direct MP4/HLS 1080p, no login. |
 | UHDMovies | Movie | 1.0.1 | Movies & TV shows, 4K/HDR with Hindi-English dual audio, direct file via signed links, no login. |
 | MultiMovies | Movie | 1.0.1 | Movies & TV shows via VidBolt HLS, multi-audio tracks (Hindi/Tamil/Telugu/English) + English subs, no login. |

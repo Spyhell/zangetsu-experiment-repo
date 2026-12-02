@@ -159,3 +159,5 @@ MIT.
 | Popcornflix | Movie | 1.0.0 | Free ad-supported movies + TV series, direct MP4 + subtitles, no login. |
 | Bilibili TV | Anime | 1.0.0 | Licensed donghua + anime (Tales of Herding Gods, 110 free eps), muxed MP4 360p + multi-language subtitles, no login. |
 | Anime Alb TV | Anime | 1.0.0 | Albanian-dubbed anime (Dragon Ball Z, movies) via vidmoly HLS, no login. |
+| Samsung TV Plus | Movie | 1.0.0 | Free ad-supported live TV (India) — 205 channels (News, Movies, Music, Kids), clear HLS, no login. |
+| Haystack News | Movie | 1.0.0 | Free ad-supported news clips (US local + world), direct CloudFront HLS, no login. |

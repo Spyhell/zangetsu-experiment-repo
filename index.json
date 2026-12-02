@@ -1081,6 +1081,24 @@
       "name": "AnimeSalt",
       "type": "anime",
       "version": "1.0.0"
+    },
+    {
+      "file": "providers/samsungtvplus.js",
+      "id": "samsungtvplus",
+      "lang": "en",
+      "logo": "icons/samsungtvplus.png",
+      "name": "Samsung TV Plus",
+      "type": "movie",
+      "version": "1.0.0"
+    },
+    {
+      "file": "providers/haystacknews.js",
+      "id": "haystacknews",
+      "lang": "en",
+      "logo": "icons/haystacknews.png",
+      "name": "Haystack News",
+      "type": "movie",
+      "version": "1.0.0"
     }
   ]
 }

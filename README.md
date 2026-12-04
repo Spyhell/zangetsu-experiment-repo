@@ -163,3 +163,5 @@ MIT.
 | Haystack News | Movie | 1.0.0 | Free ad-supported news clips (US local + world), direct CloudFront HLS, no login. |
 | IPTV India | Movie | 1.0.0 | Free live Indian TV — 824 channels (News, Entertainment, Movies, Sports, Kids) from the public iptv-org playlist, direct HLS, no login. |
 | LocalNow | Movie | 1.0.0 | Free ad-supported live channels + movies (US local news, weather, films), direct HLS, no login. |
+| Runtime | Movie | 1.0.0 | Free ad-supported movies + series + live channels (EN + Spanish catalog), direct HLS via OTTera API, no login. |
+| VIZIO WatchFree+ | Movie | 1.0.0 | Free ad-supported live TV + on-demand movies (US), direct MediaTailor HLS, no login. |

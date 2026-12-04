@@ -1117,6 +1117,24 @@
    "name": "LocalNow",
    "type": "movie",
    "version": "1.0.0"
+  },
+  {
+   "file": "providers/runtime.js",
+   "id": "runtime",
+   "lang": "en",
+   "logo": "icons/runtime.png",
+   "name": "Runtime",
+   "type": "movie",
+   "version": "1.0.0"
+  },
+  {
+   "file": "providers/watchfreeplus.js",
+   "id": "watchfreeplus",
+   "lang": "en",
+   "logo": "icons/watchfreeplus.png",
+   "name": "VIZIO WatchFree+",
+   "type": "movie",
+   "version": "1.0.0"
   }
  ]
 }

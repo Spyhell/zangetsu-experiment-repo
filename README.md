@@ -165,3 +165,4 @@ MIT.
 | LocalNow | Movie | 1.0.0 | Free ad-supported live channels + movies (US local news, weather, films), direct HLS, no login. |
 | Runtime | Movie | 1.0.0 | Free ad-supported movies + series + live channels (EN + Spanish catalog), direct HLS via OTTera API, no login. |
 | VIZIO WatchFree+ | Movie | 1.0.0 | Free ad-supported live TV + on-demand movies (US), direct MediaTailor HLS, no login. |
+| LG Channels | Movie | 1.0.0 | Free ad-supported live TV (800+ US channels), direct HLS via LG Channels API, no login. |

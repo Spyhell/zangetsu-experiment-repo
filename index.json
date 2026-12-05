@@ -1135,6 +1135,15 @@
    "name": "VIZIO WatchFree+",
    "type": "movie",
    "version": "1.0.0"
+  },
+  {
+   "file": "providers/lgchannels.js",
+   "id": "lgchannels",
+   "lang": "en",
+   "logo": "icons/lgchannels.png",
+   "name": "LG Channels",
+   "type": "movie",
+   "version": "1.0.0"
   }
  ]
 }

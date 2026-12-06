@@ -1144,6 +1144,15 @@
    "name": "LG Channels",
    "type": "movie",
    "version": "1.0.0"
+  },
+  {
+   "file": "providers/zeam.js",
+   "id": "zeam",
+   "lang": "en",
+   "logo": "icons/zeam.png",
+   "name": "Zeam",
+   "type": "movie",
+   "version": "1.0.0"
   }
  ]
 }

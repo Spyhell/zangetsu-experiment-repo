@@ -158,7 +158,7 @@ MIT.
 | The Roku Channel | Movie | 1.0.0 | Free ad-supported movies + series incl. anime (Naruto, Hunter x Hunter), multi-audio HLS up to 1080p, no login. |
 | Popcornflix | Movie | 1.0.0 | Free ad-supported movies + TV series, direct MP4 + subtitles, no login. |
 | Bilibili TV | Anime | 1.0.0 | Licensed donghua + anime (Tales of Herding Gods, 110 free eps), muxed MP4 360p + multi-language subtitles, no login. |
-| Anime Alb TV | Anime | 1.0.0 | Albanian-dubbed anime (Dragon Ball Z, movies) via vidmoly HLS, no login. |
+| Anime Alb TV | Anime | 1.1.1 | Albanian-dubbed anime (Dragon Ball Z, movies) via vidmoly HLS, no login. |
 | Samsung TV Plus | Movie | 1.0.0 | Free ad-supported live TV (India) — 205 channels (News, Movies, Music, Kids), clear HLS, no login. |
 | Haystack News | Movie | 1.0.0 | Free ad-supported news clips (US local + world), direct CloudFront HLS, no login. |
 | IPTV India | Movie | 1.0.0 | Free live Indian TV — 824 channels (News, Entertainment, Movies, Sports, Kids) from the public iptv-org playlist, direct HLS, no login. |
@@ -166,3 +166,4 @@ MIT.
 | Runtime | Movie | 1.0.0 | Free ad-supported movies + series + live channels (EN + Spanish catalog), direct HLS via OTTera API, no login. |
 | VIZIO WatchFree+ | Movie | 1.0.0 | Free ad-supported live TV + on-demand movies (US), direct MediaTailor HLS, no login. |
 | LG Channels | Movie | 1.0.0 | Free ad-supported live TV (800+ US channels), direct HLS via LG Channels API, no login. |
+| Zeam | Movie | 1.0.0 | Free live local news — ~200 US stations, direct HLS via Zeam StreamInfo API, no login. |

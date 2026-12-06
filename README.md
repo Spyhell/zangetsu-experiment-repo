@@ -167,3 +167,4 @@ MIT.
 | VIZIO WatchFree+ | Movie | 1.0.0 | Free ad-supported live TV + on-demand movies (US), direct MediaTailor HLS, no login. |
 | LG Channels | Movie | 1.0.0 | Free ad-supported live TV (800+ US channels), direct HLS via LG Channels API, no login. |
 | Zeam | Movie | 1.0.0 | Free live local news — ~200 US stations, direct HLS via Zeam StreamInfo API, no login. |
+| STIRR | Movie | 1.0.0 | Free live TV — 158 US channels, direct HLS via STIRR playable API, no login. |

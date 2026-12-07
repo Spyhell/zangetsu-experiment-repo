@@ -1171,6 +1171,15 @@
       "name": "BYUtv",
       "type": "movie",
       "version": "1.0.0"
+    },
+    {
+      "file": "providers/revry.js",
+      "id": "revry",
+      "lang": "en",
+      "logo": "icons/revry.png",
+      "name": "Revry",
+      "type": "movie",
+      "version": "1.0.0"
     }
   ]
 }

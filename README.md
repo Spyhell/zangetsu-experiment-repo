@@ -168,3 +168,4 @@ MIT.
 | LG Channels | Movie | 1.0.0 | Free ad-supported live TV (800+ US channels), direct HLS via LG Channels API, no login. |
 | Zeam | Movie | 1.0.0 | Free live local news — ~200 US stations, direct HLS via Zeam StreamInfo API, no login. |
 | STIRR | Movie | 1.0.0 | Free live TV — 158 US channels, direct HLS via STIRR playable API, no login. |
+| BYUtv | Movie | 1.0.0 | Free family TV + movies (Studio C, The Chosen), HLS up to 1080p via BYUtv API, no login. |

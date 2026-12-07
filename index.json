@@ -1162,6 +1162,15 @@
       "name": "STIRR",
       "type": "movie",
       "version": "1.0.0"
+    },
+    {
+      "file": "providers/byutv.js",
+      "id": "byutv",
+      "lang": "en",
+      "logo": "icons/byutv.png",
+      "name": "BYUtv",
+      "type": "movie",
+      "version": "1.0.0"
     }
   ]
 }

@@ -170,3 +170,5 @@ MIT.
 | STIRR | Movie | 1.0.0 | Free live TV — 158 US channels, direct HLS via STIRR playable API, no login. |
 | BYUtv | Movie | 1.0.0 | Free family TV + movies (Studio C, The Chosen), HLS up to 1080p via BYUtv API, no login. |
 | Revry | Movie | 1.0.0 | Free LGBTQ+ movies + series (King Of Drag), clear HLS up to 1080p + subtitles, no login. |
+| PBS KIDS | Movie | 1.0.0 | Free kids full episodes (Daniel Tiger, Wild Kratts, Arthur), clear HLS to 720p, EN/ES multi-audio + captions, no login. |
+| IPTV Pakistan | Movie | 1.0.0 | Free live Pakistani TV — 95 channels (News, Entertainment, Kids, Sports) from the public iptv-org playlist, direct HLS, no login. |

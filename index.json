@@ -1180,6 +1180,24 @@
       "name": "Revry",
       "type": "movie",
       "version": "1.0.0"
+    },
+    {
+      "file": "providers/pbskids.js",
+      "id": "pbskids",
+      "lang": "en",
+      "logo": "icons/pbskids.png",
+      "name": "PBS KIDS",
+      "type": "movie",
+      "version": "1.0.0"
+    },
+    {
+      "file": "providers/iptvpakistan.js",
+      "id": "iptvpakistan",
+      "lang": "en",
+      "logo": "icons/iptvpakistan.png",
+      "name": "IPTV Pakistan",
+      "type": "movie",
+      "version": "1.0.0"
     }
   ]
 }

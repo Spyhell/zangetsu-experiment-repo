@@ -1198,6 +1198,24 @@
       "name": "IPTV Pakistan",
       "type": "movie",
       "version": "1.0.0"
+    },
+    {
+      "file": "providers/aryplus.js",
+      "id": "aryplus",
+      "lang": "ur",
+      "logo": "icons/aryplus.png",
+      "name": "ARY Plus",
+      "type": "movie",
+      "version": "1.0.0"
+    },
+    {
+      "file": "providers/iptvbangladesh.js",
+      "id": "iptvbangladesh",
+      "lang": "en",
+      "logo": "icons/iptvbangladesh.png",
+      "name": "IPTV Bangladesh",
+      "type": "movie",
+      "version": "1.0.0"
     }
   ]
 }

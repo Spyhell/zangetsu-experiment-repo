@@ -174,3 +174,5 @@ MIT.
 | IPTV Pakistan | Movie | 1.0.0 | Free live Pakistani TV — 95 channels (News, Entertainment, Kids, Sports) from the public iptv-org playlist, direct HLS, no login. |
 | ARY Plus | Movie | 1.0.0 | Free Pakistani dramas + shows (Rutba, Jeeto Pakistan) + 5 live ARY channels, clear HLS up to 2160p + English subtitles, no login. |
 | IPTV Bangladesh | Movie | 1.0.0 | Free live Bangladeshi TV — 37 channels (News, Entertainment, Kids) from the public iptv-org playlist, direct HLS, no login. |
+| Shout! TV | Movie | 1.0.0 | Free movies + live channels (Stagecoach, MST3K, classic film/TV) via Shout Factory TV guest access, clear HLS + English subtitles, no login. |
+| AnimeKhor | Anime | 1.0.0 | Free donghua with English + Indonesian subtitles (Sword Of Coming, Renegade Immortal), OK.ru/Dailymotion streams, no login. |

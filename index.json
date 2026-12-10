@@ -1216,6 +1216,24 @@
       "name": "IPTV Bangladesh",
       "type": "movie",
       "version": "1.0.0"
+    },
+    {
+      "file": "providers/shouttv.js",
+      "id": "shouttv",
+      "lang": "en",
+      "logo": "icons/shouttv.png",
+      "name": "Shout! TV",
+      "type": "movie",
+      "version": "1.0.0"
+    },
+    {
+      "file": "providers/animekhor.js",
+      "id": "animekhor",
+      "lang": "en",
+      "logo": "icons/animekhor.png",
+      "name": "AnimeKhor",
+      "type": "anime",
+      "version": "1.0.0"
     }
   ]
 }

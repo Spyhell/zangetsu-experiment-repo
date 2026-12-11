@@ -176,3 +176,5 @@ MIT.
 | IPTV Bangladesh | Movie | 1.0.0 | Free live Bangladeshi TV — 37 channels (News, Entertainment, Kids) from the public iptv-org playlist, direct HLS, no login. |
 | Shout! TV | Movie | 1.0.0 | Free movies + live channels (Stagecoach, MST3K, classic film/TV) via Shout Factory TV guest access, clear HLS + English subtitles, no login. |
 | AnimeKhor | Anime | 1.0.0 | Free donghua with English + Indonesian subtitles (Sword Of Coming, Renegade Immortal), OK.ru/Dailymotion streams, no login. |
+| AniDUB | Anime | 1.0.0 | Russian-dubbed anime (Black Clover, Naruto), clear HLS 720p/480p, no login. |
+| DonghuaStream | Anime | 1.0.0 | Donghua with multi-language subtitles (Perfect World, Swallowed Star), OK.ru/Dailymotion streams, no login. |

@@ -1234,6 +1234,24 @@
       "name": "AnimeKhor",
       "type": "anime",
       "version": "1.0.0"
+    },
+    {
+      "id": "anidub",
+      "name": "AniDUB",
+      "version": "1.0.0",
+      "type": "anime",
+      "lang": "ru",
+      "file": "providers/anidub.js",
+      "logo": "icons/anidub.png"
+    },
+    {
+      "id": "donghuastream",
+      "name": "DonghuaStream",
+      "version": "1.0.0",
+      "type": "anime",
+      "lang": "en",
+      "file": "providers/donghuastream.js",
+      "logo": "icons/donghuastream.png"
     }
   ]
 }

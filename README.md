@@ -178,3 +178,5 @@ MIT.
 | AnimeKhor | Anime | 1.0.0 | Free donghua with English + Indonesian subtitles (Sword Of Coming, Renegade Immortal), OK.ru/Dailymotion streams, no login. |
 | AniDUB | Anime | 1.0.0 | Russian-dubbed anime (Black Clover, Naruto), clear HLS 720p/480p, no login. |
 | DonghuaStream | Anime | 1.0.0 | Donghua with multi-language subtitles (Perfect World, Swallowed Star), OK.ru/Dailymotion streams, no login. |
+| AfroLandTV | Movie | 1.0.0 | Free Black/Nollywood movies + shows + 16 live channels, clear HLS + English subtitles via OTTera API, no login. |
+| Toon Goggles | Movie | 1.0.0 | Free kids cartoons + shows + 16 live channels (Sonic Superstars, Talking Tom), clear HLS via OTTera API, no login. |

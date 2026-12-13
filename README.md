@@ -180,3 +180,5 @@ MIT.
 | DonghuaStream | Anime | 1.0.0 | Donghua with multi-language subtitles (Perfect World, Swallowed Star), OK.ru/Dailymotion streams, no login. |
 | AfroLandTV | Movie | 1.0.0 | Free Black/Nollywood movies + shows + 16 live channels, clear HLS + English subtitles via OTTera API, no login. |
 | Toon Goggles | Movie | 1.0.0 | Free kids cartoons + shows + 16 live channels (Sonic Superstars, Talking Tom), clear HLS via OTTera API, no login. |
+| ARD Mediathek | Movie | 1.0.0 | Free German public-TV movies + series + docs (Tatort), clear HLS multi-audio + German subtitles, no login. |
+| wedotv | Movie | 1.0.0 | Free ad-supported movies + series (My Name Is Nobody), clear HLS up to 1080p + multi-language subtitles, no login. |

@@ -1270,6 +1270,24 @@
    "lang": "en",
    "file": "providers/toongoggles.js",
    "logo": "icons/toongoggles.png"
+  },
+  {
+   "id": "ardmediathek",
+   "name": "ARD Mediathek",
+   "version": "1.0.0",
+   "type": "movie",
+   "lang": "de",
+   "file": "providers/ardmediathek.js",
+   "logo": "icons/ardmediathek.png"
+  },
+  {
+   "id": "wedotv",
+   "name": "wedotv",
+   "version": "1.0.0",
+   "type": "movie",
+   "lang": "en",
+   "file": "providers/wedotv.js",
+   "logo": "icons/wedotv.png"
   }
  ]
 }

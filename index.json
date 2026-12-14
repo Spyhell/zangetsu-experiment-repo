@@ -1288,6 +1288,24 @@
    "lang": "en",
    "file": "providers/wedotv.js",
    "logo": "icons/wedotv.png"
+  },
+  {
+   "id": "estrellatv",
+   "name": "EstrellaTV",
+   "version": "1.0.0",
+   "type": "movie",
+   "lang": "es",
+   "file": "providers/estrellatv.js",
+   "logo": "icons/estrellatv.png"
+  },
+  {
+   "id": "kartoonchannel",
+   "name": "Kartoon Channel",
+   "version": "1.0.0",
+   "type": "movie",
+   "lang": "en",
+   "file": "providers/kartoonchannel.js",
+   "logo": "icons/kartoonchannel.png"
   }
  ]
 }

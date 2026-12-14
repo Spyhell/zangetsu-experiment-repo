@@ -182,3 +182,5 @@ MIT.
 | Toon Goggles | Movie | 1.0.0 | Free kids cartoons + shows + 16 live channels (Sonic Superstars, Talking Tom), clear HLS via OTTera API, no login. |
 | ARD Mediathek | Movie | 1.0.0 | Free German public-TV movies + series + docs (Tatort), clear HLS multi-audio + German subtitles, no login. |
 | wedotv | Movie | 1.0.0 | Free ad-supported movies + series (My Name Is Nobody), clear HLS up to 1080p + multi-language subtitles, no login. |
+| EstrellaTV | Movie | 1.0.0 | Free Spanish movies + shows (Amor Y Frijoles, Infieles, El Hormiguero), clear HLS + Spanish subtitles via OTTera API, no login. |
+| Kartoon Channel | Movie | 1.0.0 | Free kids shows + movies + anime row (Super Mario Bros, Bakugan, Yu-Gi-Oh), clear HLS + English subtitles via OTTera API, no login. |

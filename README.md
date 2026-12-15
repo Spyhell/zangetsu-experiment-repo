@@ -184,3 +184,5 @@ MIT.
 | wedotv | Movie | 1.0.0 | Free ad-supported movies + series (My Name Is Nobody), clear HLS up to 1080p + multi-language subtitles, no login. |
 | EstrellaTV | Movie | 1.0.0 | Free Spanish movies + shows (Amor Y Frijoles, Infieles, El Hormiguero), clear HLS + Spanish subtitles via OTTera API, no login. |
 | Kartoon Channel | Movie | 1.0.0 | Free kids shows + movies + anime row (Super Mario Bros, Bakugan, Yu-Gi-Oh), clear HLS + English subtitles via OTTera API, no login. |
+| 3Cat | Movie | 1.0.0 | Free Catalan public-TV programmes + films (TV3, El 33), clear MP4 + Catalan subtitles, no login. |
+| RTM Klik | Movie | 1.0.0 | Free Malaysian public-TV movies + programmes + documentaries, clear HLS up to 1080p, no login. |

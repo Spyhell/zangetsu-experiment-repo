@@ -186,3 +186,5 @@ MIT.
 | Kartoon Channel | Movie | 1.0.0 | Free kids shows + movies + anime row (Super Mario Bros, Bakugan, Yu-Gi-Oh), clear HLS + English subtitles via OTTera API, no login. |
 | 3Cat | Movie | 1.0.0 | Free Catalan public-TV programmes + films (TV3, El 33), clear MP4 + Catalan subtitles, no login. |
 | RTM Klik | Movie | 1.0.0 | Free Malaysian public-TV movies + programmes + documentaries, clear HLS up to 1080p, no login. |
+| RaiPlay | Movie | 1.0.0 | Free Italian public-TV programmes + series (Report, Un Posto Al Sole), clear HLS + subtitles, no login. |
+| RTHK | Movie | 1.0.0 | Free Hong Kong public-TV programmes (TV31/TV32 English), clear HLS multi-audio + Chinese subtitles, no login. |

@@ -1324,6 +1324,24 @@
       "lang": "ms",
       "file": "providers/rtmklik.js",
       "logo": "icons/rtmklik.png"
+    },
+    {
+      "id": "raiplay",
+      "name": "RaiPlay",
+      "version": "1.0.0",
+      "type": "movie",
+      "lang": "it",
+      "file": "providers/raiplay.js",
+      "logo": "icons/raiplay.png"
+    },
+    {
+      "id": "rthk",
+      "name": "RTHK",
+      "version": "1.0.0",
+      "type": "movie",
+      "lang": "zh",
+      "file": "providers/rthk.js",
+      "logo": "icons/rthk.png"
     }
   ]
 }

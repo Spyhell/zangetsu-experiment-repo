@@ -188,3 +188,5 @@ MIT.
 | RTM Klik | Movie | 1.0.0 | Free Malaysian public-TV movies + programmes + documentaries, clear HLS up to 1080p, no login. |
 | RaiPlay | Movie | 1.0.0 | Free Italian public-TV programmes + series (Report, Un Posto Al Sole), clear HLS + subtitles, no login. |
 | RTHK | Movie | 1.0.0 | Free Hong Kong public-TV programmes (TV31/TV32 English), clear HLS multi-audio + Chinese subtitles, no login. |
+| RTP Play | Movie | 1.0.0 | Free Portuguese public-TV programmes + documentaries (Telejornal), clear HLS up to 720p + subtitles, no login. |
+| RTVCPlay | Movie | 1.0.0 | Free Colombian public-TV movies + series + documentaries (Romeo y Buseta), clear HLS up to 5 Mbps, no login. |

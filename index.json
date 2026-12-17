@@ -1342,6 +1342,24 @@
       "lang": "zh",
       "file": "providers/rthk.js",
       "logo": "icons/rthk.png"
+    },
+    {
+      "id": "rtpplay",
+      "name": "RTP Play",
+      "version": "1.0.0",
+      "type": "movie",
+      "lang": "pt",
+      "file": "providers/rtpplay.js",
+      "logo": "icons/rtpplay.png"
+    },
+    {
+      "id": "rtvcplay",
+      "name": "RTVCPlay",
+      "version": "1.0.0",
+      "type": "movie",
+      "lang": "es",
+      "file": "providers/rtvcplay.js",
+      "logo": "icons/rtvcplay.png"
     }
   ]
 }

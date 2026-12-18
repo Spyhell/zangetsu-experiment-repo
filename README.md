@@ -190,3 +190,5 @@ MIT.
 | RTHK | Movie | 1.0.0 | Free Hong Kong public-TV programmes (TV31/TV32 English), clear HLS multi-audio + Chinese subtitles, no login. |
 | RTP Play | Movie | 1.0.0 | Free Portuguese public-TV programmes + documentaries (Telejornal), clear HLS up to 720p + subtitles, no login. |
 | RTVCPlay | Movie | 1.0.0 | Free Colombian public-TV movies + series + documentaries (Romeo y Buseta), clear HLS up to 5 Mbps, no login. |
+| SRF Play | Movie | 1.0.0 | Free Swiss public-TV programmes + news + documentaries (Rundschau, Tagesschau), clear HLS up to 1080p + German subtitles, no login. |
+| RTV SLO | Movie | 1.0.0 | Free Slovenian public-TV programmes + news (Dnevnik, Odmevi), clear HLS up to 1080p + Slovenian subtitles, no login. |

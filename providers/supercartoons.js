@@ -1,7 +1,7 @@
 // SuperCartoons source for the Zangetsu app.
 // Backend: https://www.supercartoons.net — classic cartoons
 // (Tom & Jerry, Looney Tunes, Popeye, Pink Panther, Disney, ...).
-// Each cartoon page carries a direct mp4 (https://ww.supercartoons.net/...),
+// Each cartoon page carries a direct mp4 (https://www.supercartoons.net/<serie>/<slug>.mp4),
 // no login, no JS crypto. Search via /?s=<query>, home rows per series.
 // ES5 only.
 
@@ -23,7 +23,7 @@ function getInfo() {
   return {
     name: 'SuperCartoons', lang: 'en', baseUrl: SITE,
     logo: SITE + '/wp-content/themes/supercartoons/images/logo.png',
-    type: 'movie', version: '1.0.1'
+    type: 'movie', version: '1.0.2'
   };
 }
 
@@ -52,19 +52,38 @@ function _htmlUnesc(s) {
     .replace(/&lt;/g, '<').replace(/&gt;/g, '>');
 }
 
-// Parse cartoon cards: <a href=".../cartoon/<slug>/">...<img src thumb alt title>
+// Parse cartoon cards. 2026-12-18 site redesign: cards are now
+// <a class="c" href="/cartoon/<slug>/"><picture><img src="/art/..." alt="">
+// </picture><span class="d">6:31</span><b>Title</b></a> (relative hrefs,
+// empty alt, title in <b>). Old absolute-href/alt form kept as fallback.
+function _abs(u) {
+  if (!u) return u;
+  if (u.indexOf('http') === 0) return u;
+  return SITE + (u.charAt(0) === '/' ? u : '/' + u);
+}
 function _parseCards(html) {
   var out = [], seen = {};
-  var re = /<a href="(https:\/\/www\.supercartoons\.net\/cartoon\/[^"]+\/)">[\s\S]*?<img[^>]*src="([^"]+)"[^>]*alt="([^"]*)"/g;
+  var re = /<a[^>]*href="((?:https:\/\/www\.supercartoons\.net)?\/cartoon\/[^"]+\/)"[^>]*>([\s\S]*?)<\/a>/g;
   var m;
   while ((m = re.exec(html)) !== null) {
-    var url = m[1];
+    var url = _abs(m[1]);
     if (seen[url]) continue;
+    var inner = m[2];
+    var img = (inner.match(/<img[^>]*src="([^"]+)"/) || [])[1] || '';
+    if (!img) continue;
     seen[url] = true;
-    var title = _htmlUnesc(m[3]).trim() || url.split('/').filter(Boolean).pop();
+    var title = '';
+    var b = inner.match(/<b>([\s\S]*?)<\/b>/);
+    if (b) title = b[1].replace(/<[^>]+>/g, ' ');
+    if (!title.trim()) {
+      var alt = (inner.match(/<img[^>]*alt="([^"]*)"/) || [])[1] || '';
+      title = alt;
+    }
+    title = _htmlUnesc(title).replace(/\s+/g, ' ').trim()
+      || url.split('/').filter(Boolean).pop();
     out.push({
       id: 'supercartoons://cartoon/' + url.split('/').filter(Boolean).pop(),
-      title: title, url: url, type: 'movie', cover: m[2]
+      title: title, url: url, type: 'movie', cover: _abs(img)
     });
   }
   return out;
@@ -128,7 +147,7 @@ function getVideoSources(episodeUrl) {
   if (url.indexOf('http') !== 0) return Promise.reject(new Error('SuperCartoons: bad episode url'));
   return _get(url).then(function (html) {
     var out = [];
-    var re = /(https:\/\/ww\.supercartoons\.net\/[a-z0-9-]+\/[a-z0-9-]+\.mp4)/g;
+    var re = /(https:\/\/(?:ww|www)\.supercartoons\.net\/[a-z0-9-]+\/[a-z0-9-]+\.mp4)/g;
     var m, seen = {};
     while ((m = re.exec(html)) !== null) {
       if (seen[m[1]]) continue;

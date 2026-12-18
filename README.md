@@ -37,7 +37,7 @@ Source repo for the [Zangetsu](https://github.com/Spyou/Zangetsu) app.
 | Live TV India | Movie | 1.0.0 | 700+ live Indian TV channels (News, Sports, Movies, Music, Kids). |
 | World Live TV | Movie | 1.0.0 | Live TV: India + USA + UK (~2,500 channels). |
 | Music Live TV | Movie | 1.0.0 | Live music TV channels worldwide. |
-| SuperCartoons | Movie | 1.0.1 | Classic cartoons, direct mp4. |
+| SuperCartoons | Movie | 1.0.2 | Classic cartoons, direct mp4. |
 | Nyaa Anime | Anime | 1.0.3 | Anime torrents from nyaa.si, ranked by seeders. |
 | Kids Live TV | Movie | 1.0.0 | Live kids TV channels worldwide. |
 | AnimeSuge | Anime | 1.0.4 | Anime streaming with sub & dub, soft subtitles. |

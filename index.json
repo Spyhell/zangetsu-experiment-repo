@@ -1360,6 +1360,24 @@
       "lang": "es",
       "file": "providers/rtvcplay.js",
       "logo": "icons/rtvcplay.png"
+    },
+    {
+      "file": "providers/srfplay.js",
+      "id": "srfplay",
+      "lang": "de",
+      "logo": "icons/srfplay.png",
+      "name": "SRF Play",
+      "type": "movie",
+      "version": "1.0.0"
+    },
+    {
+      "file": "providers/rtvslo.js",
+      "id": "rtvslo",
+      "lang": "sl",
+      "logo": "icons/rtvslo.png",
+      "name": "RTV SLO",
+      "type": "movie",
+      "version": "1.0.0"
     }
   ]
 }

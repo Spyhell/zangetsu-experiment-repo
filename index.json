@@ -1378,6 +1378,24 @@
       "name": "RTV SLO",
       "type": "movie",
       "version": "1.0.0"
+    },
+    {
+      "file": "providers/errjupiter.js",
+      "id": "errjupiter",
+      "lang": "et",
+      "logo": "icons/errjupiter.png",
+      "name": "ERR Jupiter",
+      "type": "movie",
+      "version": "1.0.0"
+    },
+    {
+      "file": "providers/lrtmediateka.js",
+      "id": "lrtmediateka",
+      "lang": "lt",
+      "logo": "icons/lrtmediateka.png",
+      "name": "LRT Mediateka",
+      "type": "movie",
+      "version": "1.0.0"
     }
   ]
 }

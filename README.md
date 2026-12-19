@@ -192,3 +192,5 @@ MIT.
 | RTVCPlay | Movie | 1.0.0 | Free Colombian public-TV movies + series + documentaries (Romeo y Buseta), clear HLS up to 5 Mbps, no login. |
 | SRF Play | Movie | 1.0.0 | Free Swiss public-TV programmes + news + documentaries (Rundschau, Tagesschau), clear HLS up to 1080p + German subtitles, no login. |
 | RTV SLO | Movie | 1.0.0 | Free Slovenian public-TV programmes + news (Dnevnik, Odmevi), clear HLS up to 1080p + Slovenian subtitles, no login. |
+| ERR Jupiter | Movie | 1.0.0 | Free Estonian public-TV programmes + news (Aktuaalne kaamera), clear HLS up to 1080p multi-audio + Estonian subtitles, no login. |
+| LRT Mediateka | Movie | 1.0.0 | Free Lithuanian public-TV programmes + news + concerts (Panorama), clear HLS up to 1080p, no login. |

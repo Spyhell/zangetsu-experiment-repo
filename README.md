@@ -194,3 +194,5 @@ MIT.
 | RTV SLO | Movie | 1.0.0 | Free Slovenian public-TV programmes + news (Dnevnik, Odmevi), clear HLS up to 1080p + Slovenian subtitles, no login. |
 | ERR Jupiter | Movie | 1.0.0 | Free Estonian public-TV programmes + news (Aktuaalne kaamera), clear HLS up to 1080p multi-audio + Estonian subtitles, no login. |
 | LRT Mediateka | Movie | 1.0.0 | Free Lithuanian public-TV programmes + news + concerts (Panorama), clear HLS up to 1080p, no login. |
+| Kanal D | Movie | 1.0.0 | Free Turkish TV dramas (Arka Sokaklar, Uzak Sehir, Esref Ruya), clear HLS up to 1080p, no login. |
+| RSI Play | Movie | 1.0.0 | Free Italian Swiss public-TV programmes + news (Patti chiari, Telegiornale), clear HLS multi-audio + subtitles, no login. |

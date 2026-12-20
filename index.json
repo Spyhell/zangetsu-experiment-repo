@@ -1396,6 +1396,24 @@
       "name": "LRT Mediateka",
       "type": "movie",
       "version": "1.0.0"
+    },
+    {
+      "file": "providers/kanald.js",
+      "id": "kanald",
+      "lang": "tr",
+      "logo": "icons/kanald.png",
+      "name": "Kanal D",
+      "type": "movie",
+      "version": "1.0.0"
+    },
+    {
+      "file": "providers/rsiplay.js",
+      "id": "rsiplay",
+      "lang": "it",
+      "logo": "icons/rsiplay.png",
+      "name": "RSI Play",
+      "type": "movie",
+      "version": "1.0.0"
     }
   ]
 }

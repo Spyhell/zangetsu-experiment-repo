@@ -1414,6 +1414,24 @@
       "name": "RSI Play",
       "type": "movie",
       "version": "1.0.0"
+    },
+    {
+      "file": "providers/showtv.js",
+      "id": "showtv",
+      "lang": "tr",
+      "logo": "icons/showtv.png",
+      "name": "Show TV",
+      "type": "movie",
+      "version": "1.0.0"
+    },
+    {
+      "file": "providers/startv.js",
+      "id": "startv",
+      "lang": "tr",
+      "logo": "icons/startv.png",
+      "name": "Star TV",
+      "type": "movie",
+      "version": "1.0.0"
     }
   ]
 }

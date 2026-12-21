@@ -196,3 +196,5 @@ MIT.
 | LRT Mediateka | Movie | 1.0.0 | Free Lithuanian public-TV programmes + news + concerts (Panorama), clear HLS up to 1080p, no login. |
 | Kanal D | Movie | 1.0.0 | Free Turkish TV dramas (Arka Sokaklar, Uzak Sehir, Esref Ruya), clear HLS up to 1080p, no login. |
 | RSI Play | Movie | 1.0.0 | Free Italian Swiss public-TV programmes + news (Patti chiari, Telegiornale), clear HLS multi-audio + subtitles, no login. |
+| Show TV | Movie | 1.0.0 | Free Turkish TV dramas (Kizilcik Serbeti, Cukur, Bahar), clear HLS up to 1080p, no login. |
+| Star TV | Movie | 1.0.0 | Free Turkish TV dramas (Carpinti, Yali Capkini, Sahipsizler), clear HLS up to 720p, no login. |

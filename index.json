@@ -1432,6 +1432,24 @@
       "name": "Star TV",
       "type": "movie",
       "version": "1.0.0"
+    },
+    {
+      "file": "providers/atv.js",
+      "id": "atv",
+      "lang": "tr",
+      "logo": "icons/atv.png",
+      "name": "ATV",
+      "type": "movie",
+      "version": "1.0.0"
+    },
+    {
+      "file": "providers/maoriplus.js",
+      "id": "maoriplus",
+      "lang": "mi",
+      "logo": "icons/maoriplus.png",
+      "name": "Maori+",
+      "type": "movie",
+      "version": "1.0.0"
     }
   ]
 }

@@ -1450,6 +1450,24 @@
       "name": "Maori+",
       "type": "movie",
       "version": "1.0.0"
+    },
+    {
+      "file": "providers/tv8.js",
+      "id": "tv8",
+      "lang": "tr",
+      "logo": "icons/tv8.png",
+      "name": "TV8",
+      "type": "movie",
+      "version": "1.0.0"
+    },
+    {
+      "file": "providers/servustv.js",
+      "id": "servustv",
+      "lang": "de",
+      "logo": "icons/servustv.png",
+      "name": "ServusTV",
+      "type": "movie",
+      "version": "1.0.0"
     }
   ]
 }

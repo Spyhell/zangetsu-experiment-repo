@@ -200,3 +200,5 @@ MIT.
 | Star TV | Movie | 1.0.0 | Free Turkish TV dramas (Carpinti, Yali Capkini, Sahipsizler), clear HLS up to 720p, no login. |
 | ATV | Movie | 1.0.0 | Free Turkish TV dramas (Kurulus Osman, Hercai, Ezel), clear MP4 up to 1080p, no login. |
 | Maori+ | Movie | 1.0.0 | Free NZ Maori public-TV shows + movies (Tatau, Ahikaroa), clear MP4 + HLS multi-audio + subtitles, no login. |
+| TV8 | Movie | 1.0.0 | Free Turkish TV programmes (MasterChef Turkiye, Survivor, Yemekteyiz), clear HLS + MP4, no login. |
+| ServusTV | Movie | 1.0.0 | Free Austrian Red Bull TV documentaries + shows, clear HLS multi-audio, no login. |

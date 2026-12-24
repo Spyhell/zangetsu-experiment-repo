@@ -1468,6 +1468,24 @@
       "name": "ServusTV",
       "type": "movie",
       "version": "1.0.0"
+    },
+    {
+      "file": "providers/bnt.js",
+      "id": "bnt",
+      "lang": "bg",
+      "logo": "icons/bnt.png",
+      "name": "BNT",
+      "type": "movie",
+      "version": "1.0.0"
+    },
+    {
+      "file": "providers/aljazeera.js",
+      "id": "aljazeera",
+      "lang": "en",
+      "logo": "icons/aljazeera.png",
+      "name": "Al Jazeera",
+      "type": "movie",
+      "version": "1.0.0"
     }
   ]
 }

@@ -202,3 +202,5 @@ MIT.
 | Maori+ | Movie | 1.0.0 | Free NZ Maori public-TV shows + movies (Tatau, Ahikaroa), clear MP4 + HLS multi-audio + subtitles, no login. |
 | TV8 | Movie | 1.0.0 | Free Turkish TV programmes (MasterChef Turkiye, Survivor, Yemekteyiz), clear HLS + MP4, no login. |
 | ServusTV | Movie | 1.0.0 | Free Austrian Red Bull TV documentaries + shows, clear HLS multi-audio, no login. |
+| BNT | Movie | 1.0.0 | Free Bulgarian National TV shows + films (Panorama, Brazdi), clear MP4, no login. |
+| Al Jazeera | Movie | 1.0.0 | Free English documentaries + news shows (Fault Lines, 101 East, Inside Story), clear HLS + MP4 + subtitles, no login. |

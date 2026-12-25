@@ -1256,7 +1256,7 @@
     {
       "id": "afrolandtv",
       "name": "AfroLandTV",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "type": "movie",
       "lang": "en",
       "file": "providers/afrolandtv.js",
@@ -1265,7 +1265,7 @@
     {
       "id": "toongoggles",
       "name": "Toon Goggles",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "type": "movie",
       "lang": "en",
       "file": "providers/toongoggles.js",
@@ -1292,7 +1292,7 @@
     {
       "id": "estrellatv",
       "name": "EstrellaTV",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "type": "movie",
       "lang": "es",
       "file": "providers/estrellatv.js",
@@ -1301,7 +1301,7 @@
     {
       "id": "kartoonchannel",
       "name": "Kartoon Channel",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "type": "movie",
       "lang": "en",
       "file": "providers/kartoonchannel.js",
@@ -1484,6 +1484,24 @@
       "lang": "en",
       "logo": "icons/aljazeera.png",
       "name": "Al Jazeera",
+      "type": "movie",
+      "version": "1.0.0"
+    },
+    {
+      "file": "providers/stvr.js",
+      "id": "stvr",
+      "lang": "sk",
+      "logo": "icons/stvr.png",
+      "name": "STVR",
+      "type": "movie",
+      "version": "1.0.0"
+    },
+    {
+      "file": "providers/cgtn.js",
+      "id": "cgtn",
+      "lang": "en",
+      "logo": "icons/cgtn.png",
+      "name": "CGTN",
       "type": "movie",
       "version": "1.0.0"
     }

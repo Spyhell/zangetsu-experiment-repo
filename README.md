@@ -178,12 +178,12 @@ MIT.
 | AnimeKhor | Anime | 1.0.0 | Free donghua with English + Indonesian subtitles (Sword Of Coming, Renegade Immortal), OK.ru/Dailymotion streams, no login. |
 | AniDUB | Anime | 1.0.0 | Russian-dubbed anime (Black Clover, Naruto), clear HLS 720p/480p, no login. |
 | DonghuaStream | Anime | 1.0.0 | Donghua with multi-language subtitles (Perfect World, Swallowed Star), OK.ru/Dailymotion streams, no login. |
-| AfroLandTV | Movie | 1.0.0 | Free Black/Nollywood movies + shows + 16 live channels, clear HLS + English subtitles via OTTera API, no login. |
-| Toon Goggles | Movie | 1.0.0 | Free kids cartoons + shows + 16 live channels (Sonic Superstars, Talking Tom), clear HLS via OTTera API, no login. |
+| AfroLandTV | Movie | 1.0.1 | Free Black/Nollywood movies + shows + 16 live channels, clear HLS + English subtitles via OTTera API, no login. |
+| Toon Goggles | Movie | 1.0.1 | Free kids cartoons + shows + 16 live channels (Sonic Superstars, Talking Tom), clear HLS via OTTera API, no login. |
 | ARD Mediathek | Movie | 1.0.0 | Free German public-TV movies + series + docs (Tatort), clear HLS multi-audio + German subtitles, no login. |
 | wedotv | Movie | 1.0.0 | Free ad-supported movies + series (My Name Is Nobody), clear HLS up to 1080p + multi-language subtitles, no login. |
-| EstrellaTV | Movie | 1.0.0 | Free Spanish movies + shows (Amor Y Frijoles, Infieles, El Hormiguero), clear HLS + Spanish subtitles via OTTera API, no login. |
-| Kartoon Channel | Movie | 1.0.0 | Free kids shows + movies + anime row (Super Mario Bros, Bakugan, Yu-Gi-Oh), clear HLS + English subtitles via OTTera API, no login. |
+| EstrellaTV | Movie | 1.0.1 | Free Spanish movies + shows (Amor Y Frijoles, Infieles, El Hormiguero), clear HLS + Spanish subtitles via OTTera API, no login. |
+| Kartoon Channel | Movie | 1.0.1 | Free kids shows + movies + anime row (Super Mario Bros, Bakugan, Yu-Gi-Oh), clear HLS + English subtitles via OTTera API, no login. |
 | 3Cat | Movie | 1.0.0 | Free Catalan public-TV programmes + films (TV3, El 33), clear MP4 + Catalan subtitles, no login. |
 | RTM Klik | Movie | 1.0.0 | Free Malaysian public-TV movies + programmes + documentaries, clear HLS up to 1080p, no login. |
 | RaiPlay | Movie | 1.0.0 | Free Italian public-TV programmes + series (Report, Un Posto Al Sole), clear HLS + subtitles, no login. |
@@ -204,3 +204,5 @@ MIT.
 | ServusTV | Movie | 1.0.0 | Free Austrian Red Bull TV documentaries + shows, clear HLS multi-audio, no login. |
 | BNT | Movie | 1.0.0 | Free Bulgarian National TV shows + films (Panorama, Brazdi), clear MP4, no login. |
 | Al Jazeera | Movie | 1.0.0 | Free English documentaries + news shows (Fault Lines, 101 East, Inside Story), clear HLS + MP4 + subtitles, no login. |
+| STVR | Movie | 1.0.0 | Free Slovak public-TV archive shows + films (Duel, Vrazdy v dolinach), clear HLS up to 1080p + Slovak subtitles, no login. |
+| CGTN | Movie | 1.0.0 | Free English news + documentary videos (Cool China, Facts Tell), clear HLS up to 1080p, no login. |

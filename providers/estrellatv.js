@@ -22,7 +22,7 @@ function getInfo() {
     name: 'EstrellaTV', lang: 'es',
     baseUrl: SITE,
     logo: SITE + '/favicon.ico',
-    type: 'movie', version: '1.0.0'
+    type: 'movie', version: '1.0.1'
   };
 }
 
@@ -260,7 +260,9 @@ function _probeMaster(url) {
       var nameM = /NAME="([^"]+)"/.exec(line);
       var lang = langM ? langM[1].toLowerCase() : 'en';
       if (lang === 'eng') lang = 'en';
-      subs.push({ url: uri[1], lang: lang, label: nameM ? nameM[1] : lang });
+      var suri = uri[1];
+      if (!/^https?:\/\//i.test(suri)) suri = url.replace(/\/[^\/]*$/, '/') + suri.replace(/^\//, '');
+      subs.push({ url: suri, lang: lang, label: nameM ? nameM[1] : lang });
     }
     return subs;
   });
@@ -278,6 +280,17 @@ function getVideoSources(episodeUrl, opts) {
       var master = m[0];
       return _probeMaster(master).then(function (subs) {
         var src = { url: master, quality: 'Auto', container: 'hls' };
+        if (subs.length) src.subtitles = subs;
+        return [src];
+      });
+    }
+    // 1b. OTTera otteravision master (AfroLandTV migrated off Kaltura
+    // 2026-12-25; muxed audio, relative subtitle URIs absolutized).
+    m = /https:\/\/[^\/"'\\\s]*otteravision\.com\/[^"'\\\s]+_master\.m3u8/.exec(text);
+    if (m) {
+      var omaster = m[0];
+      return _probeMaster(omaster).then(function (subs) {
+        var src = { url: omaster, quality: 'Auto', container: 'hls' };
         if (subs.length) src.subtitles = subs;
         return [src];
       });

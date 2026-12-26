@@ -206,3 +206,5 @@ MIT.
 | Al Jazeera | Movie | 1.0.0 | Free English documentaries + news shows (Fault Lines, 101 East, Inside Story), clear HLS + MP4 + subtitles, no login. |
 | STVR | Movie | 1.0.0 | Free Slovak public-TV archive shows + films (Duel, Vrazdy v dolinach), clear HLS up to 1080p + Slovak subtitles, no login. |
 | CGTN | Movie | 1.0.0 | Free English news + documentary videos (Cool China, Facts Tell), clear HLS up to 1080p, no login. |
+| À Punt | Movie | 1.0.0 | Free Valencian public-TV programmes + films (En casa d'Inés, Atrapa'm si pots), clear HLS + MP4 + Valencian subtitles, no login. |
+| Telemadrid | Movie | 1.0.0 | Free Madrid public-TV programmes (La noche golfa, Madrid directo), clear HLS + MP4, no login. |

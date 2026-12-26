@@ -1504,6 +1504,24 @@
       "name": "CGTN",
       "type": "movie",
       "version": "1.0.0"
+    },
+    {
+      "file": "providers/apuntmedia.js",
+      "id": "apuntmedia",
+      "lang": "ca",
+      "logo": "icons/apuntmedia.png",
+      "name": "À Punt",
+      "type": "movie",
+      "version": "1.0.0"
+    },
+    {
+      "file": "providers/telemadrid.js",
+      "id": "telemadrid",
+      "lang": "es",
+      "logo": "icons/telemadrid.png",
+      "name": "Telemadrid",
+      "type": "movie",
+      "version": "1.0.0"
     }
   ]
 }

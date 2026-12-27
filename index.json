@@ -1522,6 +1522,24 @@
       "name": "Telemadrid",
       "type": "movie",
       "version": "1.0.0"
+    },
+    {
+      "file": "providers/ib3.js",
+      "id": "ib3",
+      "lang": "ca",
+      "logo": "icons/ib3.png",
+      "name": "IB3",
+      "type": "movie",
+      "version": "1.0.0"
+    },
+    {
+      "file": "providers/rtpa.js",
+      "id": "rtpa",
+      "lang": "es",
+      "logo": "icons/rtpa.png",
+      "name": "RTPA",
+      "type": "movie",
+      "version": "1.0.0"
     }
   ]
 }

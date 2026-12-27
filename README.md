@@ -208,3 +208,5 @@ MIT.
 | CGTN | Movie | 1.0.0 | Free English news + documentary videos (Cool China, Facts Tell), clear HLS up to 1080p, no login. |
 | À Punt | Movie | 1.0.0 | Free Valencian public-TV programmes + films (En casa d'Inés, Atrapa'm si pots), clear HLS + MP4 + Valencian subtitles, no login. |
 | Telemadrid | Movie | 1.0.0 | Free Madrid public-TV programmes (La noche golfa, Madrid directo), clear HLS + MP4, no login. |
+| IB3 | Movie | 1.0.0 | Free Balearic public-TV programmes (A dins, IB3 Noticies, Animalia), clear MP4, no login. |
+| RTPA | Movie | 1.0.0 | Free Asturias public-TV programmes (El picu, Conexion Asturias), clear HLS up to 1080p, no login. |

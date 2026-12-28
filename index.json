@@ -1510,7 +1510,7 @@
       "id": "apuntmedia",
       "lang": "ca",
       "logo": "icons/apuntmedia.png",
-      "name": "À Punt",
+      "name": "\u00c0 Punt",
       "type": "movie",
       "version": "1.0.0"
     },
@@ -1538,6 +1538,24 @@
       "lang": "es",
       "logo": "icons/rtpa.png",
       "name": "RTPA",
+      "type": "movie",
+      "version": "1.0.0"
+    },
+    {
+      "file": "providers/rik.js",
+      "id": "rik",
+      "lang": "el",
+      "logo": "icons/rik.png",
+      "name": "RIK",
+      "type": "movie",
+      "version": "1.0.0"
+    },
+    {
+      "file": "providers/thaipbs.js",
+      "id": "thaipbs",
+      "lang": "th",
+      "logo": "icons/thaipbs.png",
+      "name": "Thai PBS",
       "type": "movie",
       "version": "1.0.0"
     }

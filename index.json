@@ -1558,6 +1558,24 @@
       "name": "Thai PBS",
       "type": "movie",
       "version": "1.0.0"
+    },
+    {
+      "file": "providers/kvf.js",
+      "id": "kvf",
+      "lang": "fo",
+      "logo": "icons/kvf.png",
+      "name": "KVF",
+      "type": "movie",
+      "version": "1.0.0"
+    },
+    {
+      "file": "providers/smrtv.js",
+      "id": "smrtv",
+      "lang": "it",
+      "logo": "icons/smrtv.png",
+      "name": "San Marino RTV",
+      "type": "movie",
+      "version": "1.0.0"
     }
   ]
 }

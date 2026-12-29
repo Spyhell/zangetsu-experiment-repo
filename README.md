@@ -212,3 +212,5 @@ MIT.
 | RTPA | Movie | 1.0.0 | Free Asturias public-TV programmes (El picu, Conexion Asturias), clear HLS up to 1080p, no login. |
 | RIK | Movie | 1.0.0 | Free Cyprus public-TV programmes + English News, clear MP4, no login. |
 | Thai PBS | Movie | 1.0.0 | Free Thai public-TV programmes (Inside Kids, documentaries), clear HLS, no login. |
+| KVF | Movie | 1.0.0 | Free Faroe Islands public-TV programmes (Andaktin, Moti), clear HLS up to 1080p, no login. |
+| San Marino RTV | Movie | 1.0.0 | Free San Marino public-TV programmes (Rivediamoli), clear HLS up to 720p, no login. |

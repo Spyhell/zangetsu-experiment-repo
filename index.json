@@ -1510,7 +1510,7 @@
       "id": "apuntmedia",
       "lang": "ca",
       "logo": "icons/apuntmedia.png",
-      "name": "\u00c0 Punt",
+      "name": "À Punt",
       "type": "movie",
       "version": "1.0.0"
     },
@@ -1574,6 +1574,24 @@
       "lang": "it",
       "logo": "icons/smrtv.png",
       "name": "San Marino RTV",
+      "type": "movie",
+      "version": "1.0.0"
+    },
+    {
+      "file": "providers/aajtak.js",
+      "id": "aajtak",
+      "lang": "hi",
+      "logo": "icons/aajtak.png",
+      "name": "Aaj Tak",
+      "type": "movie",
+      "version": "1.0.0"
+    },
+    {
+      "file": "providers/rtva.js",
+      "id": "rtva",
+      "lang": "ca",
+      "logo": "icons/rtva.png",
+      "name": "RTVA",
       "type": "movie",
       "version": "1.0.0"
     }

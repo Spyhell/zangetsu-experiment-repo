@@ -216,3 +216,5 @@ MIT.
 | San Marino RTV | Movie | 1.0.0 | Free San Marino public-TV programmes (Rivediamoli), clear HLS up to 720p, no login. |
 | Aaj Tak | Movie | 1.0.0 | Free Hindi news programmes (Vardaat, Dangal, Black & White), clear HLS + MP4, no login. |
 | RTVA | Movie | 1.0.0 | Free Andorra public-TV programmes (Informatiu), clear HLS, no login. |
+| Sky News Arabia | Movie | 1.0.0 | Free Arabic news programmes (Altasiea, Newsroom, Counterattack), clear HLS + MP4, no login. |
+| SKAI TV | Movie | 1.0.0 | Free Greek TV shows (Happy Traveller), clear HLS + MP4, no login. |

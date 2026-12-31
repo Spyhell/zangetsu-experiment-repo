@@ -1594,6 +1594,24 @@
       "name": "RTVA",
       "type": "movie",
       "version": "1.0.0"
+    },
+    {
+      "file": "providers/skynewsarabia.js",
+      "id": "skynewsarabia",
+      "lang": "ar",
+      "logo": "icons/skynewsarabia.png",
+      "name": "Sky News Arabia",
+      "type": "movie",
+      "version": "1.0.0"
+    },
+    {
+      "file": "providers/skai.js",
+      "id": "skai",
+      "lang": "el",
+      "logo": "icons/skai.png",
+      "name": "SKAI TV",
+      "type": "movie",
+      "version": "1.0.0"
     }
   ]
 }

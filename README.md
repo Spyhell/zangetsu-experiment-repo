@@ -218,3 +218,5 @@ MIT.
 | RTVA | Movie | 1.0.0 | Free Andorra public-TV programmes (Informatiu), clear HLS, no login. |
 | Sky News Arabia | Movie | 1.0.0 | Free Arabic news programmes (Altasiea, Newsroom, Counterattack), clear HLS + MP4, no login. |
 | SKAI TV | Movie | 1.0.0 | Free Greek TV shows (Happy Traveller), clear HLS + MP4, no login. |
+| ABP Live | Movie | 1.0.0 | Free Indian news videos (entertainment, sports, business), clear HLS up to 1080p, no login. |
+| India TV | Movie | 1.0.0 | Free Hindi shows + news videos (Aap Ki Adalat, Aaj Ki Baat), clear HLS up to 1080p, no login. |

@@ -1612,6 +1612,24 @@
       "name": "SKAI TV",
       "type": "movie",
       "version": "1.0.0"
+    },
+    {
+      "file": "providers/abplive.js",
+      "id": "abplive",
+      "lang": "en",
+      "logo": "icons/abplive.png",
+      "name": "ABP Live",
+      "type": "movie",
+      "version": "1.0.0"
+    },
+    {
+      "file": "providers/indiatv.js",
+      "id": "indiatv",
+      "lang": "hi",
+      "logo": "icons/indiatv.png",
+      "name": "India TV",
+      "type": "movie",
+      "version": "1.0.0"
     }
   ]
 }

@@ -1630,6 +1630,24 @@
       "name": "India TV",
       "type": "movie",
       "version": "1.0.0"
+    },
+    {
+      "file": "providers/republicworld.js",
+      "id": "republicworld",
+      "lang": "en",
+      "logo": "icons/republicworld.png",
+      "name": "Republic World",
+      "type": "movie",
+      "version": "1.0.0"
+    },
+    {
+      "file": "providers/hindustantimes.js",
+      "id": "hindustantimes",
+      "lang": "en",
+      "logo": "icons/hindustantimes.png",
+      "name": "Hindustan Times",
+      "type": "movie",
+      "version": "1.0.0"
     }
   ]
 }

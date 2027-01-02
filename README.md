@@ -220,3 +220,5 @@ MIT.
 | SKAI TV | Movie | 1.0.0 | Free Greek TV shows (Happy Traveller), clear HLS + MP4, no login. |
 | ABP Live | Movie | 1.0.0 | Free Indian news videos (entertainment, sports, business), clear HLS up to 1080p, no login. |
 | India TV | Movie | 1.0.0 | Free Hindi shows + news videos (Aap Ki Adalat, Aaj Ki Baat), clear HLS up to 1080p, no login. |
+| Republic World | Movie | 1.0.0 | Free Indian news videos, clear HLS + MP4 up to 720p + subtitles, no login. |
+| Hindustan Times | Movie | 1.0.0 | Free Indian news videos, clear HLS, no login. |
